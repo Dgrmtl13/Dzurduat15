@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1e3a5f">
+  <title>Digoronca–Rusça Sözlük (Таказов Ф.М., 2003)</title>
+  <style>
+    :root {
+      --primary: #1e3a5f;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 18px 16px 14px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    }
+    header h1 { font-size: 1.15rem; font-weight: 700; margin-bottom: 2px; }
+    header p { font-size: 0.8rem; opacity: 0.85; margin-bottom: 10px; }
+    .search-box { display: flex; gap: 8px; }
+    input[type="search"] {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: none;
+      font-size: 1rem;
+      outline: none;
+    }
+    .info-bar {
+      max-width: 720px;
+      margin: 10px auto 0;
+      padding: 0 14px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+    main {
+      max-width: 720px;
+      margin: 8px auto 40px;
+      padding: 0 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .word {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .meaning { font-size: 0.94rem; color: var(--text); }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 32px 16px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Дигорон – Уруссаг Дзурдуат</h1>
+    <p>Ф.М. Таказов (2003) • Çevrimdışı Web Sözlük</p>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="Digoronca (ӕ veya æ) ya da Rusça ara..." autocomplete="off">
+    </div>
+  </header>
+
+  <div class="info-bar">
+    <span id="statusText">Yükleniyor...</span>
+    <span id="countText"></span>
+  </div>
+
+  <main id="results"></main>
+
+  <script>
+    const DB_NAME = 'DigoronDictionaryDB';
+    const STORE_NAME = 'entries';
+    const DB_VERSION = 1;
+    let allEntries = [];
+
+    function normalizeText(str) {
+      return (str || '')
+        .toLowerCase()
+        .replace(/æ/g, 'ӕ') // Latin æ -> Kiril ӕ
+        .trim();
+    }
+
+    function openDB() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(DB_NAME, DB_VERSION);
+        req.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains(STORE_NAME)) {
+            db.createObjectStore(STORE_NAME, { keyPath: 'id', autoIncrement: true });
+          }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function saveToDB(entries) {
+      const db = await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        const store = tx.objectStore(STORE_NAME);
+        store.clear();
+        entries.forEach(item => store.add(item));
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+
+    async function loadFromDB() {
+      const db = await openDB();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_NAME, 'readonly');
+        const store = tx.objectStore(STORE_NAME);
+        const req = store.getAll();
+        req.onsuccess = () => resolve(req.result || []);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    function render(list) {
+      const container = document.getElementById('results');
+      const countText = document.getElementById('countText');
+      container.innerHTML = '';
+      countText.textContent = list.length + ' madde';
+
+      if (list.length === 0) {
+        container.innerHTML = '<div class="empty">Eşleşen kelime bulunamadı.</div>';
+        return;
+      }
+
+      const slice = list.slice(0, 100);
+      const frag = document.createDocumentFragment();
+      slice.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="word">${item.digor}</div>
+          <div class="meaning">${item.rus}</div>
+        `;
+        frag.appendChild(card);
+      });
+      container.appendChild(frag);
+    }
+
+    async function init() {
+      const statusText = document.getElementById('statusText');
+      try {
+        const resp = await fetch('sozluk.json');
+        if (!resp.ok) throw new Error('JSON okunamadı');
+        const data = await resp.json();
+        allEntries = data;
+        await saveToDB(data);
+        statusText.textContent = 'Güncel • Çevrimdışı hazır';
+      } catch (err) {
+        allEntries = await loadFromDB();
+        statusText.textContent = allEntries.length
+          ? 'Çevrimdışı mod (hafızadan)'
+          : 'sozluk.json yüklenemedi';
+      }
+      render(allEntries);
+    }
+
+    let timer;
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        const q = normalizeText(e.target.value);
+        if (!q) return render(allEntries);
+        const filtered = allEntries.filter(item =>
+          normalizeText(item.digor).includes(q) ||
+          normalizeText(item.rus).includes(q)
+        );
+        render(filtered);
+      }, 150);
+    });
+
+    init();
+  </script>
+</body>
+</html>

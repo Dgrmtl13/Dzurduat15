@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "dig_00001",
+    "dig": "абетӕ",
+    "tr": "Alfabe",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00002",
+    "dig": "абхазаг",
+    "tr": "Abhazca",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00003",
+    "dig": "авдез",
+    "tr": "Abdest",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00004",
+    "dig": "агъа [аhа]",
+    "tr": "Aha - işte",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00005",
+    "dig": "адӕгъейаг",
+    "tr": "Adigeyce",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00006",
+    "dig": "адӕймаг (мн. адӕймӕгутӕ)",
+    "tr": "Adam-(adamlar)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00007",
+    "dig": "адили",
+    "tr": "71.1cm uzunluğunda ölçü",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00008",
+    "dig": "азуймаг ; азуймаг фӕууӕд, азуймаг, ӕ мард ); азуймаг дӕр ниууо! ; нӕуӕг ӕгъдӕуттӕ нӕ уарзта ӕ азуймаги фӕууиндау да пропади ты пропадом! (3, 36/1 74); 2. нечистая сила; черт силу (19, 39)",
+    "tr": "Allah'ın cezası! Şeytan,",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00009",
+    "dig": "айрӕнпӕн",
+    "tr": "Alanı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00010",
+    "dig": "аламат ; мӕнӕ дессаг, аламат!",
+    "tr": "Alamet - acayip - olağanüstü",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00011",
+    "dig": "Алӕгатӕ",
+    "tr": "Alagovy destanında 3-Nart'ın isimlerinden.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00012",
+    "dig": "аллайаг",
+    "tr": "Alay konusu, yeteneksiz, rezil",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00013",
+    "dig": "алтайаг",
+    "tr": "Altaylı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00014",
+    "dig": "амменӕ",
+    "tr": "Amin",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00015",
+    "dig": "ампъезгай, ампъӕзгай",
+    "tr": "Adım - adım",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00016",
+    "dig": "ампъез ; ампъез кӕнун Елсиратмӕ куддӕр байампъез кӕна",
+    "tr": "Adım",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00017",
+    "dig": "арвирд",
+    "tr": "Açık hava - (parıldayan)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00018",
+    "dig": "артӕн",
+    "tr": "Alt karın, bağırsak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00019",
+    "dig": "асбийнойнаг",
+    "tr": "Ailesinin eski üyesi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00020",
+    "dig": "Ахсахъ-Темур",
+    "tr": "Aksak - Timur",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00021",
+    "dig": "ахсей",
+    "tr": "Altmış = 60",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00022",
+    "dig": "ӕ",
+    "tr": "onun, kendi",
+    "ru": "его, свой",
+    "en": "his, its, own"
+  },
+  {
+    "id": "dig_00023",
+    "dig": "ӕбагӕнӕг",
+    "tr": "evsiz, barksız",
+    "ru": "бездомный",
+    "en": "homeless"
+  },
+  {
+    "id": "dig_00024",
+    "dig": "ӕбарӕ",
+    "tr": "haklarından mahrum, haksız",
+    "ru": "бесправный",
+    "en": "rightless, disenfranchised"
+  },
+  {
+    "id": "dig_00025",
+    "dig": "ӕбӕбау",
+    "tr": "asla!, katiyen!",
+    "ru": "ни-ни!",
+    "en": "not at all!, never!"
+  },
+  {
+    "id": "dig_00026",
+    "dig": "ӕбӕззон",
+    "tr": "yaramaz, işe yaramaz, gereksiz",
+    "ru": "негодный, бесполезный, ненужный",
+    "en": "useless, worthless, unnecessary"
+  },
+  {
+    "id": "dig_00027",
+    "dig": "ӕбӕлвурд",
+    "tr": "Açıkça - aleni",
+    "ru": "неопределенный",
+    "en": "indefinite, uncertain"
+  },
+  {
+    "id": "dig_00028",
+    "dig": "ӕбӕлвурд",
+    "tr": "belirsiz, kesin olmayan",
+    "ru": "неопределенный",
+    "en": "indefinite, uncertain"
+  },
+  {
+    "id": "dig_00029",
+    "dig": "ӕбӕрӕг",
+    "tr": "bilinmeyen, meçhul, belirsiz",
+    "ru": "неизвестный, неведомый, неопределенный",
+    "en": "unknown, uncertain"
+  },
+  {
+    "id": "dig_00030",
+    "dig": "ӕбӕркад",
+    "tr": "kıt, verimsiz, yetersiz",
+    "ru": "скудный",
+    "en": "scarce, meager"
+  },
+  {
+    "id": "dig_00031",
+    "dig": "ӕбознӕ",
+    "tr": "nankörlük; nankör",
+    "ru": "неблагодарность, неблагодарный",
+    "en": "ingratitude; ungrateful"
+  },
+  {
+    "id": "dig_00032",
+    "dig": "ӕбон",
+    "tr": "çaresiz, yoksul, muhtaç",
+    "ru": "беспомощный, нищий",
+    "en": "helpless, destitute, poor"
+  },
+  {
+    "id": "dig_00033",
+    "dig": "ӕбуалгъ",
+    "tr": "olağanüstü; korkunç, iğrenç",
+    "ru": "необычайный, чудовищный, мерзкий",
+    "en": "extraordinary; monstrous, disgusting"
+  },
+  {
+    "id": "dig_00034",
+    "dig": "ӕваст",
+    "tr": "aniden, birdenbire, beklenmedik şekilde",
+    "ru": "вдруг, внезапно, быстро, неожиданно",
+    "en": "suddenly, unexpectedly, instantly"
+  },
+  {
+    "id": "dig_00035",
+    "dig": "ӕвастӕй",
+    "tr": "Aniden",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00036",
+    "dig": "ӕваст, ӕвваст ; ӕваст гъӕр",
+    "tr": "Ani - (birden bire)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00037",
+    "dig": "ӕвӕгӕс",
+    "tr": "sahipsiz, gözetimsiz, kimsesiz",
+    "ru": "оставшийся без присмотра, беспризорный",
+    "en": "neglected, homeless, unattended"
+  },
+  {
+    "id": "dig_00038",
+    "dig": "ӕвӕд",
+    "tr": "izsiz; çocuksuz, soyu tükenmiş",
+    "ru": "без следа, бесследный, бездетный",
+    "en": "traceless; childless"
+  },
+  {
+    "id": "dig_00039",
+    "dig": "ӕвӕдзи",
+    "tr": "görünüşe göre, muhtemelen, galiba",
+    "ru": "очевидно, вероятно, должно быть",
+    "en": "obviously, probably, likely"
+  },
+  {
+    "id": "dig_00040",
+    "dig": "ӕвӕллад",
+    "tr": "yorulmamış, dinç",
+    "ru": "неуставший, неутомленный, бодрый",
+    "en": "untired, vigorous, fresh"
+  },
+  {
+    "id": "dig_00041",
+    "dig": "ӕвӕндон",
+    "tr": "isteksiz, iradesiz, rızasız",
+    "ru": "без согласия, против воли, безвольный",
+    "en": "unwilling, without consent, spineless"
+  },
+  {
+    "id": "dig_00042",
+    "dig": "ӕвӕсайд",
+    "tr": "Aldatmayan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00043",
+    "dig": "ӕвӕсайдӕй",
+    "tr": "Aldanmadan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00044",
+    "dig": "ӕвӕстон, ӕвӕстон цӕстӕ - зинӕфсес",
+    "tr": "Aç gözlü, gözü doymaz",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00045",
+    "dig": "ӕвӕткӕ, ӕвӕдгӕ",
+    "tr": "Ahlaksız, terbiyesiz, dağınık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00046",
+    "dig": "ӕвваст см. ӕваст.",
+    "tr": "Aniden - bir anda",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00047",
+    "dig": "ӕвгӕлӕнтӕ ; ӕвгӕлӕнтӕ кӕнун",
+    "tr": "Ağrı - acı çekmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00048",
+    "dig": "ӕвгъайуаг ; ӕвгъайуаг кӕнун",
+    "tr": "Acınası, acınacak halde",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00049",
+    "dig": "ӕвгъаугӕнӕг (мн. ӕвгъаугӕнгутӕ)",
+    "tr": "Acıyan - kıyamayan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00050",
+    "dig": "ӕвгъау ; ӕвгъау кӕнун , калунмӕ ӕвгъау ӕй",
+    "tr": "Acımak - kıyamamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00051",
+    "dig": "ӕвгъӕзун I ком донӕй равгъӕзун",
+    "tr": "Ağzı çalkalamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00052",
+    "dig": "ӕвдигъд",
+    "tr": "Açık, sonsuz, uzanmış, sınırsız (deniz, ova).",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00053",
+    "dig": "ӕвеппайди",
+    "tr": "Aniden - bir anda",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00054",
+    "dig": "ӕвзаг",
+    "tr": "dil, lisan; konuşma",
+    "ru": "язык, речь",
+    "en": "language, tongue; speech"
+  },
+  {
+    "id": "dig_00055",
+    "dig": "ӕвзагзонӕг",
+    "tr": "dilbilimci",
+    "ru": "языковед",
+    "en": "linguist"
+  },
+  {
+    "id": "dig_00056",
+    "dig": "ӕвзалу",
+    "tr": "kömür",
+    "ru": "уголь",
+    "en": "coal"
+  },
+  {
+    "id": "dig_00057",
+    "dig": "ӕвзалудздзаг",
+    "tr": "karbon",
+    "ru": "углерод",
+    "en": "carbon"
+  },
+  {
+    "id": "dig_00058",
+    "dig": "ӕвзарӕ",
+    "tr": "filiz, sürgün, tomurcuk",
+    "ru": "всходы, ростки",
+    "en": "sprout, shoot"
+  },
+  {
+    "id": "dig_00059",
+    "dig": "ӕвзарӕг",
+    "tr": "seçmen, seçici; tasnif eden",
+    "ru": "избиратель; выборщик; сортировщик",
+    "en": "voter, elector; sorter"
+  },
+  {
+    "id": "dig_00060",
+    "dig": "ӕвзарун",
+    "tr": "seçmek, ayırmak; incelemek",
+    "ru": "выбирать, отбирать, избирать; расследовать",
+    "en": "to choose, to select; to investigate"
+  },
+  {
+    "id": "dig_00061",
+    "dig": "ӕвзестӕ",
+    "tr": "gümüş",
+    "ru": "серебро, серебряный",
+    "en": "silver"
+  },
+  {
+    "id": "dig_00062",
+    "dig": "ӕвзонг",
+    "tr": "genç, taze, körpe",
+    "ru": "юный, молодой",
+    "en": "young, youthful"
+  },
+  {
+    "id": "dig_00063",
+    "dig": "ӕвзугъд",
+    "tr": "çevik, hızlı; cesur; usta",
+    "ru": "проворно, быстро; умело; смело",
+    "en": "nimble, fast; skillfully; bravely"
+  },
+  {
+    "id": "dig_00064",
+    "dig": "ӕвзурӕг",
+    "tr": "nesil, soy, kuşak; filiz",
+    "ru": "росток; потомство, поколение",
+    "en": "generation, offspring; shoot"
+  },
+  {
+    "id": "dig_00065",
+    "dig": "ӕви",
+    "tr": "veya, yoksa, acaba (soru bağlacı)",
+    "ru": "или, ли, разве",
+    "en": "or, whether"
+  },
+  {
+    "id": "dig_00066",
+    "dig": "ӕврагъ",
+    "tr": "bulut",
+    "ru": "облако",
+    "en": "cloud"
+  },
+  {
+    "id": "dig_00067",
+    "dig": "ӕгадӕ",
+    "tr": "utanç, yüz karası; onursuz",
+    "ru": "бесчестье, позор, бесславие; позорный",
+    "en": "dishonor, disgrace, infamy"
+  },
+  {
+    "id": "dig_00068",
+    "dig": "ӕгас",
+    "tr": "bütün, tam; canlı, sağlıklı",
+    "ru": "весь, целый; живой, здоровый",
+    "en": "whole, entire; alive, healthy"
+  },
+  {
+    "id": "dig_00069",
+    "dig": "ӕгӕлӕнтӕ, ӕгӕлӕнтӕ кӕнун",
+    "tr": "Ağrı, acı - acı çekmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00070",
+    "dig": "ӕгӕр",
+    "tr": "çok, aşırı, gereğinden fazla",
+    "ru": "слишком, чрезмерно, чересчур",
+    "en": "too much, excessively"
+  },
+  {
+    "id": "dig_00071",
+    "dig": "ӕгомуг",
+    "tr": "dilsiz, sessiz, suskun",
+    "ru": "немой, безмолвный, молчаливый",
+    "en": "mute, silent, speechless"
+  },
+  {
+    "id": "dig_00072",
+    "dig": "ӕгъатирӕй",
+    "tr": "Acımasızca",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00073",
+    "dig": "ӕгъатирдзийнадӕ",
+    "tr": "Acımasızlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00074",
+    "dig": "ӕгъдау",
+    "tr": "kanun, gelenek, töre, kural",
+    "ru": "закон, обычай, адат, традиция, порядок",
+    "en": "law, custom, tradition, rule"
+  },
+  {
+    "id": "dig_00075",
+    "dig": "ӕгъдауӕй",
+    "tr": "Adetten, usulen, yasal olarak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00076",
+    "dig": "ӕгъдаубӕл",
+    "tr": "Adet üzere",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00077",
+    "dig": "ӕгъдаугӕнӕг (мн. ӕгъдаугӕнгутӕ)",
+    "tr": "Adet - usul yapan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00078",
+    "dig": "ӕгъдаудӕттӕг (мн. ӕгъдаудӕтгутӕ)",
+    "tr": "Adetleri yerine getiren (ler)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00079",
+    "dig": "ӕгъдауихалагӕ (мн. ӕгъдауихалагитӕ)",
+    "tr": "Adet, usul ve gelenekleri bozan (lar)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00080",
+    "dig": "ӕгъдауихалӕн, 2. ӕгъдауихалӕг (мн. ӕгъдауихалгутӕ)",
+    "tr": "Adet ve geleneklerin bozulması",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00081",
+    "dig": "ӕгъзӕлладӕ",
+    "tr": "Akışkanlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00082",
+    "dig": "ӕдас",
+    "tr": "güvenli, tehlikesiz",
+    "ru": "безопасно; безопасный",
+    "en": "safe, secure"
+  },
+  {
+    "id": "dig_00083",
+    "dig": "ӕдӕлӕ",
+    "tr": "Alt, dışarı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00084",
+    "dig": "ӕдемон",
+    "tr": "Akılsız, mantıksız.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00085",
+    "dig": "ӕдемонӕй, ӕдемонтӕй",
+    "tr": "Akılsızca - mantıksızca",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00086",
+    "dig": "ӕдзӕлгъадӕ ; ӕдзӕлгъадӕ ун",
+    "tr": "Anlamsız, yararsız, gereksiz değersiz",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00087",
+    "dig": "ӕдзурд",
+    "tr": "söz dinlemeyen, itaat etmeyen",
+    "ru": "ослушник, не слушающий",
+    "en": "disobedient, non-compliant"
+  },
+  {
+    "id": "dig_00088",
+    "dig": "ӕдули",
+    "tr": "aptal, akılsız; delice",
+    "ru": "дурак, глупец, безумец; глупый",
+    "en": "fool, stupid; crazy"
+  },
+  {
+    "id": "dig_00089",
+    "dig": "ӕдулигомау",
+    "tr": "Aptalca",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00090",
+    "dig": "ӕдулидзӕф",
+    "tr": "Aptal deli, çılgın",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00091",
+    "dig": "ӕдулидзийнадӕ",
+    "tr": "Aptallık, delilik",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00092",
+    "dig": "ӕдули ; ӕдули миутӕ кӕнун ; ӕдули ун",
+    "tr": "Aptal,deli, akılsızca",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00093",
+    "dig": "ӕз",
+    "tr": "ben",
+    "ru": "я",
+    "en": "I"
+  },
+  {
+    "id": "dig_00094",
+    "dig": "ӕзвӕд ниууадзуйнаг нӕ дӕ",
+    "tr": "Alışkanlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00095",
+    "dig": "ӕзмелу, ӕзмели, змелӕ",
+    "tr": "Ahlat gibi olgunlaşmamış meyveler.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00096",
+    "dig": "ӕзнаг",
+    "tr": "düşman",
+    "ru": "враг",
+    "en": "enemy"
+  },
+  {
+    "id": "dig_00097",
+    "dig": "ӕййевун",
+    "tr": "değiştirmek, değişmek",
+    "ru": "менять, обменивать, заменять",
+    "en": "to change, to exchange, to replace"
+  },
+  {
+    "id": "dig_00098",
+    "dig": "ӕлвӕст",
+    "tr": "Aniden ortaya çıkan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00099",
+    "dig": "ӕлгъин",
+    "tr": "Açgözlü, paragöz",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00100",
+    "dig": "ӕлдар",
+    "tr": "prens, bey, efendi",
+    "ru": "князь, господин, властелин",
+    "en": "prince, lord, master"
+  },
+  {
+    "id": "dig_00101",
+    "dig": "ӕлдареуӕгадӕ, ӕлдареуӕгдзийнадӕ",
+    "tr": "Ağalık, beylik, asalet",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00102",
+    "dig": "ӕллӕдарун см. ӕрлӕдарун.",
+    "tr": "Anlamak, hatırlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00103",
+    "dig": "ӕллӕх",
+    "tr": "Ah, eyvah, aman",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00104",
+    "dig": "ӕлхӕнун",
+    "tr": "satın almak, almak",
+    "ru": "покупать, закупать, скупать",
+    "en": "to buy, to purchase"
+  },
+  {
+    "id": "dig_00105",
+    "dig": "ӕмасӕ см. ӕмиасӕ.",
+    "tr": "Akran - aynı yaşta",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00106",
+    "dig": "ӕма ӕма ци? ӕма-гъа",
+    "tr": "Ama - ama ne",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00107",
+    "dig": "ӕмбайладӕ",
+    "tr": "Akadaşlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00108",
+    "dig": "ӕмбал",
+    "tr": "yoldaş, arkadaş, ortak",
+    "ru": "товарищ, сообщник, спутник",
+    "en": "comrade, friend, companion"
+  },
+  {
+    "id": "dig_00109",
+    "dig": "ӕмбаргӕ",
+    "tr": "Akıllı, zeki, anlayışlı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00110",
+    "dig": "ӕмбӕлгӕ",
+    "tr": "uygun, yakışan, gereken",
+    "ru": "соответствующий; положенный; должный",
+    "en": "appropriate, suitable, due"
+  },
+  {
+    "id": "dig_00111",
+    "dig": "ӕмбӕр . ӕмбӕр ун",
+    "tr": "Ağırlık ve hacim olarak eşit (olmak)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00112",
+    "dig": "ӕмбуд",
+    "tr": "çürük",
+    "ru": "гниль, гнилой",
+    "en": "rotten, decay"
+  },
+  {
+    "id": "dig_00113",
+    "dig": "ӕмбурд",
+    "tr": "toplantı, meclis, toplanma",
+    "ru": "собрание; совещание, слет",
+    "en": "meeting, assembly, gathering"
+  },
+  {
+    "id": "dig_00114",
+    "dig": "ӕмбустдзийнадӕ",
+    "tr": "Algılamalar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00115",
+    "dig": "ӕмгарӕ, ӕнгарӕ",
+    "tr": "Akran,yaşıt - (aynı yaşta)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00116",
+    "dig": "ӕмгуст",
+    "tr": "ortak çalışma, işbirliği",
+    "ru": "совместная работа, сотрудничество",
+    "en": "collaboration, joint work"
+  },
+  {
+    "id": "dig_00117",
+    "dig": "ӕмгъӕлӕсон",
+    "tr": "Ağız birliği etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00118",
+    "dig": "ӕмгъуд",
+    "tr": "vade, mühlet, süre",
+    "ru": "назначение срока",
+    "en": "deadline, term, time limit"
+  },
+  {
+    "id": "dig_00119",
+    "dig": "ӕмдзӕвгӕ",
+    "tr": "şiir",
+    "ru": "стихотворение",
+    "en": "poem"
+  },
+  {
+    "id": "dig_00120",
+    "dig": "ӕмдзурд",
+    "tr": "oybirliği, uzlaşma, fikir birliği",
+    "ru": "единодушие, согласие; сговор",
+    "en": "unanimity, agreement, consensus"
+  },
+  {
+    "id": "dig_00121",
+    "dig": "ӕмзӕл",
+    "tr": "Akort yapmak 1) - melodi 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00122",
+    "dig": "ӕмзунд",
+    "tr": "aynı fikirde olan, hemfikir",
+    "ru": "единомышленник; единомыслие",
+    "en": "like-minded, of the same mind"
+  },
+  {
+    "id": "dig_00123",
+    "dig": "ӕмидолӕ . ӕмидолӕ “й мӕ зӕрди мӕ хъарӕ",
+    "tr": "Ağzına kadar dolu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00124",
+    "dig": "ӕмном",
+    "tr": "Adaş, aynı adı taşıyan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00125",
+    "dig": "ӕмсайд ӕмсайд кӕнун (фӕуун)",
+    "tr": "Aldatılmış, aldatılmış (olmak)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00126",
+    "dig": "ӕнаййев",
+    "tr": "Ahlaksız 1) çirkin, 2).",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00127",
+    "dig": "ӕнауӕрдгӕ",
+    "tr": "Acımaksızın, merhametsizce, kıyarak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00128",
+    "dig": "ӕнауӕрдон",
+    "tr": "Acımasız - kıyıcı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00129",
+    "dig": "ӕнауӕрдонӕй",
+    "tr": "Acımasızca",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00130",
+    "dig": "ӕнауӕрдондзийнадӕ",
+    "tr": "Acımasızlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00131",
+    "dig": "ӕнахустӕй",
+    "tr": "Aç karnına, yemek yemeden",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00132",
+    "dig": "ӕна ох, ӕна, ци кӕнон!",
+    "tr": "Anne, ah anne, ne yapacağım !",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00133",
+    "dig": "ӕнӕ",
+    "tr": "-sız, -siz, olmadan (olumsuzluk eki/edatı)",
+    "ru": "без",
+    "en": "without"
+  },
+  {
+    "id": "dig_00134",
+    "dig": "ӕнӕвгъау, ӕнӕвгъауӕй",
+    "tr": "Acımasızca, merhametsizce",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00135",
+    "dig": "ӕнӕзонгӕ",
+    "tr": "yabancı, bilinmeyen, tanınmayan",
+    "ru": "незнакомец; незнакомый, неизвестный",
+    "en": "stranger; unknown, unfamiliar"
+  },
+  {
+    "id": "dig_00136",
+    "dig": "ӕнӕкуст",
+    "tr": "işsiz, çalışmayan",
+    "ru": "без работы; безработный",
+    "en": "unemployed, jobless"
+  },
+  {
+    "id": "dig_00137",
+    "dig": "ӕнӕмаст",
+    "tr": "Acısız, kedersiz, elemsiz",
+    "ru": "безобидный, необидчивый; без неприятностей",
+    "en": "harmless, trouble-free"
+  },
+  {
+    "id": "dig_00138",
+    "dig": "ӕнӕмаст",
+    "tr": "zararsız, dertsiz, tasasız",
+    "ru": "безобидный, необидчивый; без неприятностей",
+    "en": "harmless, trouble-free"
+  },
+  {
+    "id": "dig_00139",
+    "dig": "ӕнӕнифс",
+    "tr": "umutsuz, korkak, iradesiz",
+    "ru": "без надежды; малодушный, безвольный",
+    "en": "hopeless, cowardly, weak-willed"
+  },
+  {
+    "id": "dig_00140",
+    "dig": "ӕнӕраргъӕвгӕ",
+    "tr": "Acilen, acil bir iş",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00141",
+    "dig": "ӕнӕраст",
+    "tr": "yanlış, hatalı, haksız",
+    "ru": "неправильно; несправедливо",
+    "en": "wrong, incorrect, unjust"
+  },
+  {
+    "id": "dig_00142",
+    "dig": "ӕнӕрцӕф",
+    "tr": "sağlam; alıngan; dikbaşlı",
+    "ru": "обидчивый; здоровый; непослушный",
+    "en": "sturdy; touchy; obstinate"
+  },
+  {
+    "id": "dig_00143",
+    "dig": "ӕнӕсӕтгӕ",
+    "tr": "Acımasız, cüretkâr, isyankar 1) - katı 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00144",
+    "dig": "ӕнӕсбӕлвурдгонд",
+    "tr": "Açık olmayan, belirsiz",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00145",
+    "dig": "ӕнӕфӕттӕрегъӕдӕй",
+    "tr": "Acımasızca",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00146",
+    "dig": "ӕнӕфсармӕ",
+    "tr": "utanmaz, yüzsüz, arsız",
+    "ru": "без совести, без чести; бессовестно",
+    "en": "shameless, unconscionable"
+  },
+  {
+    "id": "dig_00147",
+    "dig": "ӕнгарӕ",
+    "tr": "Akran, yaşıt",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00148",
+    "dig": "ӕнгар кизгӕ",
+    "tr": "Akran kız arkadaşı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00149",
+    "dig": "ӕнгъӕвзун",
+    "tr": "Ağzı çalkalamak 1) - durulamak 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00150",
+    "dig": "ӕнгъӕл",
+    "tr": "umut, beklenti, tahmin",
+    "ru": "надежда, догадка, в надежде",
+    "en": "hope, expectation, guess"
+  },
+  {
+    "id": "dig_00151",
+    "dig": "ӕндӕр",
+    "tr": "başka, diğer",
+    "ru": "иной, прочий, другой",
+    "en": "other, another"
+  },
+  {
+    "id": "dig_00152",
+    "dig": "ӕндон",
+    "tr": "çelik",
+    "ru": "сталь; стальной",
+    "en": "steel"
+  },
+  {
+    "id": "dig_00153",
+    "dig": "ӕнкъарӕг",
+    "tr": "Algılayan, anlayan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00154",
+    "dig": "ӕнкъарӕн",
+    "tr": "Anlamak, algılamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00155",
+    "dig": "ӕнкъаргӕ",
+    "tr": "Anlamlı, önemli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00156",
+    "dig": "ӕнкъарун",
+    "tr": "Anlamak, hissetmek, algılamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00157",
+    "dig": "ӕннон, ӕнном, ӕмном",
+    "tr": "Adaş, aynı adı taşıyan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00158",
+    "dig": "ӕнос",
+    "tr": "yüzyıl, sonsuzluk",
+    "ru": "век, столетие; вечность",
+    "en": "century, eternity"
+  },
+  {
+    "id": "dig_00159",
+    "dig": "ӕнсувӕр",
+    "tr": "erkek kardeş",
+    "ru": "брат (родной)",
+    "en": "brother"
+  },
+  {
+    "id": "dig_00160",
+    "dig": "ӕнхӕст",
+    "tr": "tam, bütün, eksiksiz",
+    "ru": "полный, целый; цельный; совершенный",
+    "en": "full, complete, perfect"
+  },
+  {
+    "id": "dig_00161",
+    "dig": "ӕнхус",
+    "tr": "yardım, destek",
+    "ru": "помощь, подмога, содействие, поддержка",
+    "en": "help, assistance, support"
+  },
+  {
+    "id": "dig_00162",
+    "dig": "ӕнцад",
+    "tr": "sessiz, sakin, dingin",
+    "ru": "затишье, спокойствие; тихо, спокойно",
+    "en": "quiet, calm, peaceful"
+  },
+  {
+    "id": "dig_00163",
+    "dig": "ӕрбагъизун",
+    "tr": "Aniden soğuk oluvermesi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00164",
+    "dig": "ӕрбайгон кӕнун",
+    "tr": "Açıvermek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00165",
+    "dig": "ӕрбайгон ун",
+    "tr": "Açılıvermek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00166",
+    "dig": "ӕрбайзӕр ун",
+    "tr": "Akşam oluvermek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00167",
+    "dig": "ӕрбакӕундзаст ун",
+    "tr": "Ağlamaklı olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00168",
+    "dig": "ӕрбалӕг ун",
+    "tr": "Adam oluvermek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00169",
+    "dig": "ӕрбамӕлӕг",
+    "tr": "Aniden ölüveren",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00170",
+    "dig": "ӕрбамӕлун",
+    "tr": "Aniden ölmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00171",
+    "dig": "ӕрбампъезгӕнӕг, ӕрбайампъезгӕнӕг",
+    "tr": "Adımlayarak gelen",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00172",
+    "dig": "ӕрбанезгун ун",
+    "tr": "Aniden hasta düşmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00173",
+    "dig": "ӕрбасайун",
+    "tr": "Aldatmak - yanıltmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00174",
+    "dig": "ӕрбасӕйгӕ ун",
+    "tr": "Aniden hastalamak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00175",
+    "dig": "ӕрбауарун",
+    "tr": "Ani (sağnak) yağış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00176",
+    "dig": "ӕрбахӕлӕф кӕнун",
+    "tr": "Acele etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00177",
+    "dig": "ӕрбахсӕвӕ ун",
+    "tr": "Aniden kararmak - (gece olmak)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00178",
+    "dig": "ӕрбахъӕрӕу кӕнун",
+    "tr": "Aniden kör etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00179",
+    "dig": "ӕрбахъӕрӕу ун",
+    "tr": "Aniden kör olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00180",
+    "dig": "ӕрбахъурмӕ кӕнун",
+    "tr": "Ağlamaklı olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00181",
+    "dig": "ӕрбӕлвурдгонд",
+    "tr": "Açıklığa kavuşturulmuş",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00182",
+    "dig": "ӕрвадеуӕг кӕнун",
+    "tr": "Akrabalık (kardeşlik) ilişkileri",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00183",
+    "dig": "ӕргӕмӕрзӕ кӕнун",
+    "tr": "Anlamak, kavramak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00184",
+    "dig": "ӕргомӕггаг э",
+    "tr": "Açıklık - dürüstlük",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00185",
+    "dig": "ӕргомдзийнадӕ",
+    "tr": "Açık sözlülük - dürüstlük - samimiyet",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00186",
+    "dig": "ӕргомдзурд",
+    "tr": "Açık sözlü samimi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00187",
+    "dig": "ӕргъавун",
+    "tr": "Amaç",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00188",
+    "dig": "ӕргъӕвӕн",
+    "tr": "Amaç,hedef 1) - tetik 2) - hedefi vurma olasılığı 3)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00189",
+    "dig": "ӕрдӕганздзуд",
+    "tr": "Altı aylık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00190",
+    "dig": "ӕрдӕттун",
+    "tr": "(Yukarıdan aşağıya) vermek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00191",
+    "dig": "ӕрдзӕф ӕрдзӕф кӕнун",
+    "tr": "Alkış - alkışlamak - (düğünde el vurmak)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00192",
+    "dig": "ӕрдзуасӕ, ӕртемӕй дӕр кӕрӕдзей хӕццӕ ӕрдзуасӕ ан",
+    "tr": "Akraba, vatandaşlar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00193",
+    "dig": "ӕрдзуассӕ ун",
+    "tr": "Alışmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00194",
+    "dig": "ӕризӕр ун",
+    "tr": "Akşam olmak - kararmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00195",
+    "dig": "ӕрлӕдарӕн",
+    "tr": "Anlayabilmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00196",
+    "dig": "ӕрлӕдарун",
+    "tr": "Anlamak - makul davranmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00197",
+    "dig": "ӕрлӕдӕргӕ ун",
+    "tr": "Anlayışlı, makul olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00198",
+    "dig": "ӕрлӕдӕрун",
+    "tr": "Anlamak,",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00199",
+    "dig": "ӕрмарӕхсун",
+    "tr": "Alışmak, öğrenmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00200",
+    "dig": "ӕррабӕгъа",
+    "tr": "Aptal",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00201",
+    "dig": "ӕрсайун",
+    "tr": "Aldatmak - yanıltmak - cezbetmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00202",
+    "dig": "ӕртагъд",
+    "tr": "Akış - drenaj - damlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00203",
+    "dig": "ӕртӕрегъӕд кӕнун",
+    "tr": "Acımak - merhamet etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00204",
+    "dig": "ӕртинсӕйвадӕ",
+    "tr": "Altmış kat",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00205",
+    "dig": "ӕртинсӕймаг",
+    "tr": "Altmışıncı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00206",
+    "dig": "ӕртинсӕй, ӕртинсӕдзи",
+    "tr": "Altmış = 60",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00207",
+    "dig": "ӕртундзун",
+    "tr": "Acele aşağı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00208",
+    "dig": "ӕруӕззау ун",
+    "tr": "Ağırlaşmak - hamile kalmak - hastalamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00209",
+    "dig": "ӕрфарст ; ахурдзаути ӕрфарст",
+    "tr": "Anket - öğrencilerin anketi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00210",
+    "dig": "ӕрфӕнифӕдау",
+    "tr": "Açık ve seçik.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00211",
+    "dig": "ӕрфинсӕн",
+    "tr": "Açıklama, envanter, kayıt - dizüstü bilgisayar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00212",
+    "dig": "ӕрхӕ, (мн. ӕрхитӕ)",
+    "tr": "Ağır yağmurdan sonra akan çığ 1) - kazı enkaz, 2) - bir afet, bir felaket 3)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00213",
+    "dig": "ӕсгӕ .мадӕ, фиди цӕстӕ, ӕсги гъос",
+    "tr": "Annenin dostu, göz, babanın dostu bir kulak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00214",
+    "dig": "ӕстахсей",
+    "tr": "Altmış sekiz = 68",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00215",
+    "dig": "ӕстонгдзийнадӕ",
+    "tr": "Açlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00216",
+    "dig": "ӕстонг, стонг",
+    "tr": "Acıkmış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00217",
+    "dig": "ӕуӕзадӕ",
+    "tr": "Ağırlıksız - hafif",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00218",
+    "dig": "ӕфсадундзийнадӕ",
+    "tr": "Açları doyurmak için aşevi - imarethane v.s",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00219",
+    "dig": "ӕфтуагӕ ; мӕ фӕсонӕрхи дӕр нӕ адтӕй ӕфтуагӕ",
+    "tr": "Açgözlülük",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00220",
+    "dig": "ӕхсай",
+    "tr": "Altmış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00221",
+    "dig": "ӕхсайӕймаг",
+    "tr": "Altmışıncı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00222",
+    "dig": "ӕхсӕвӕйраг",
+    "tr": "Akşam yemeği menüsü",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00223",
+    "dig": "ӕхсӕвӕй-бонмӕ",
+    "tr": "Akşadan, sabaha kadar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00224",
+    "dig": "ӕхсӕвӕр",
+    "tr": "Akşam yemeği",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00225",
+    "dig": "ӕхсӕвӕрафонӕ",
+    "tr": "Akşam yemeği vakti",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00226",
+    "dig": "ӕхсӕвӕрӕг",
+    "tr": "Akşamlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00227",
+    "dig": "ӕхсӕвӕрдӕмӕ, ӕхсӕвирдӕмӕ",
+    "tr": "Akşama doğru",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00228",
+    "dig": "ӕхсӕвеуатгӕнӕг (мн. Ӕхсӕвеуатгӕнгутӕ",
+    "tr": "Akşam yatağı seren",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00229",
+    "dig": "ӕхсӕвеуат ӕхсӕвеуат кӕнун",
+    "tr": "Akşamlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00230",
+    "dig": "ӕхсӕз",
+    "tr": "Altı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00231",
+    "dig": "ӕхсӕзанздзуд",
+    "tr": "Altı yıllık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00232",
+    "dig": "ӕхсӕзанзиккон (мн. ӕхсӕзанзиккӕнттӕ)",
+    "tr": "Altı senelik",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00233",
+    "dig": "ӕхсӕзӕймаг",
+    "tr": "Altıncı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00234",
+    "dig": "ӕхсӕзкъумӕг",
+    "tr": "Altı köşeli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00235",
+    "dig": "ӕхсӕзкъумон",
+    "tr": "Altıgenimsi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00236",
+    "dig": "ӕхсӕзсӕдӕймаг",
+    "tr": "Altıyüzüncü",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00237",
+    "dig": "ӕхсӕзсӕди",
+    "tr": "Altıyüz",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00238",
+    "dig": "ӕхсӕзфахсон",
+    "tr": "Altı parçalı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00239",
+    "dig": "ӕхсӕзфондзинсӕдзи",
+    "tr": "Altı yüzyıl.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00240",
+    "dig": "ӕхсӕнгауӕ",
+    "tr": "Ara çit.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00241",
+    "dig": "ӕхсӕрӕ I",
+    "tr": "Altı fındıkla (çocuk oyunları)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00242",
+    "dig": "ӕхсибойнон",
+    "tr": "Altı günlük",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00243",
+    "dig": "ӕхсивадӕ",
+    "tr": "Altı kez.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00244",
+    "dig": "ӕхсивадӕй",
+    "tr": "Altı misli.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00245",
+    "dig": "ӕхсивӕрӕй",
+    "tr": "Altı katı miktarda",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00246",
+    "dig": "ӕхсидзгон",
+    "tr": "Acil ve önemli, gerekli, arzu edilen",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00247",
+    "dig": "ӕхсирбор",
+    "tr": "Açık sarı. (süt rengi)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00248",
+    "dig": "ӕхсой",
+    "tr": "Altı sayısı = 6",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00249",
+    "dig": "ӕцхъоди",
+    "tr": "Akçaağaç (kutsal)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00250",
+    "dig": "ӕnаккагдзийнадӕ",
+    "tr": "Alçaklık, şerefsizlik, ahlaksızlık, aşağılık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00251",
+    "dig": "ӕnӕбийнонтӕ",
+    "tr": "Ailesiz, ailesi olmayan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00252",
+    "dig": "ӕnӕбун",
+    "tr": "Altsız, dipsiz, çok derin",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00253",
+    "dig": "ӕnӕвналӕ",
+    "tr": "Alıngan, hassas",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00254",
+    "dig": "ӕnӕгъдау",
+    "tr": "Ahlaksız, terbiyesiz, görgüsüz",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00255",
+    "dig": "ӕnӕгъдаудзийнадӕ",
+    "tr": "Ahlaksızlık, terbiyesizlik, görgüsüzlük",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00256",
+    "dig": "ӕnӕгъолон",
+    "tr": "Alaca olmayan, renksiz 1) - adil, dürüst 2))",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00257",
+    "dig": "ӕnӕзӕгъгӕ",
+    "tr": "Anlatılamayacak 1) - açıklanamaz 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00258",
+    "dig": "ӕnӕзунд, ӕнӕзунд ун",
+    "tr": "Akılsız, deli, pervasız (olmak)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00259",
+    "dig": "ӕnӕмадӕ",
+    "tr": "Annesiz, annesi olmayan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00260",
+    "dig": "ӕnӕнгъӕлӕги, ӕнӕнгъӕлти",
+    "tr": "Aniden, birdenbire, beklenmedik bir şekilde",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00261",
+    "dig": "ӕnӕном, ӕнӕнон",
+    "tr": "Anonim, adı yok.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00262",
+    "dig": "ӕnӕрӕстаг",
+    "tr": "Adil olmayan, 1) - haksız 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00263",
+    "dig": "ӕnӕрӕстагдзийнадӕ",
+    "tr": "Adaletsizlik, haksızlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00264",
+    "dig": "ӕnӕсӕрӕн",
+    "tr": "Aptal",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00265",
+    "dig": "ӕnӕсӕрӕндзийнадӕ",
+    "tr": "Aptallık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00266",
+    "dig": "ӕnӕфӕткӕдзийнадӕ",
+    "tr": "Ahlaksızlık, terbiyesizlik",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00267",
+    "dig": "ӕnӕфӕткӕ, ӕнӕфӕтгӕ",
+    "tr": "Ahlaksız, terbiyesiz 1) - dağınık 2) - kural tanımayan 3)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00268",
+    "dig": "ӕnӕфӕткон",
+    "tr": "Alışılmadık 1) - dağınık 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00269",
+    "dig": "ӕnӕхатирӕй",
+    "tr": "Amansızca, acımasızca, zalimce",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00270",
+    "dig": "ӕnӕхуцаудзийнадӕ",
+    "tr": "Allahsızlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00271",
+    "dig": "ӕnӕхуцау, (мн. ӕнӕхуцӕуттӕ)",
+    "tr": "Allahsız, ateist",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00272",
+    "dig": "бабӕласӕгун кӕнун",
+    "tr": "Ağaçlandırmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00273",
+    "dig": "бабӕласӕгун ун",
+    "tr": "Ağaçlarla kaplı, ağaçlık olması.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00274",
+    "dig": "бабийнойнаг кӕнун",
+    "tr": "Aile kurmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00275",
+    "dig": "бабийнойнаг ун",
+    "tr": "Aile olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00276",
+    "dig": "бабийнонтӕ ун",
+    "tr": "Aile oluşturmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00277",
+    "dig": "бабонзонгӕ кӕнун",
+    "tr": "Alçakgönüllü, mütevazı yapmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00278",
+    "dig": "бабонзонгӕ ун",
+    "tr": "Alçak gönüllü, mütevazı olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00279",
+    "dig": "бавгъау кӕнун",
+    "tr": "Acımak - kıyamamak - esirgemek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00280",
+    "dig": "бавгъӕзун",
+    "tr": "Ağzı çalkalamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00281",
+    "dig": "багъомпал ун",
+    "tr": "Alışmak - dadanmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00282",
+    "dig": "бадарун зӕрдӕбӕл бадарун цӕстӕмӕ бадарун",
+    "tr": "Akılda tutmak - anımsamak - hatırlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00283",
+    "dig": "бадзиназун",
+    "tr": "Ağlayabilmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00284",
+    "dig": "бадзурдадӕ",
+    "tr": "Anlaşma",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00285",
+    "dig": "базарадон",
+    "tr": "Alisveris.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00286",
+    "dig": "базудӕ кӕнун",
+    "tr": "Aç gözlü",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00287",
+    "dig": "байампъез кӕнун",
+    "tr": "Adım atmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00288",
+    "dig": "байгонгӕнӕг (мн. байгонгӕнгутӕ)",
+    "tr": "Açan(lar)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00289",
+    "dig": "байгонгӕнӕн",
+    "tr": "Açma imkânı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00290",
+    "dig": "байгон кӕнун",
+    "tr": "Açmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00291",
+    "dig": "байгон ун",
+    "tr": "Açılmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00292",
+    "dig": "байзӕргӕнӕг, байизӕргӕнӕг",
+    "tr": "Akşamcı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00293",
+    "dig": "байзӕр кӕнун, байизӕр кӕнун",
+    "tr": "Akşam etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00294",
+    "dig": "байзӕр ун I",
+    "tr": "Akşam olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00295",
+    "dig": "байзӕр ун II байизӕр ун",
+    "tr": "Akşam karanlığının başlaması",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00296",
+    "dig": "байтамалдзийнадӕ",
+    "tr": "Aptallık, değersizlik 1) uyuşukluk, kuvvetsizlik 2).",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00297",
+    "dig": "бакӕун",
+    "tr": "Ağlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00298",
+    "dig": "бакуддӕртӕ кӕнун",
+    "tr": "Acayiplik yapmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00299",
+    "dig": "балӕдӕрун балӕдӕрун кӕнун",
+    "tr": "Anlamak - anlatmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00300",
+    "dig": "балер",
+    "tr": "Alabalık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00301",
+    "dig": "балергӕс",
+    "tr": "Alabalık yetiştiren",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00302",
+    "dig": "балердзау I бафӕлладӕнцӕ и балердзаутӕ донбеттӕрӕн ковунцӕ балердзаутӕ ӕртӕ цӕхгун ковӕггагемӕй",
+    "tr": "Alabalıkçı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00303",
+    "dig": "бамбилтӕ кӕнун",
+    "tr": "Ağzına kadar doldurmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00304",
+    "dig": "бамбилтӕ ун",
+    "tr": "Ağzına kadar dolmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00305",
+    "dig": "барӕг II (мн. Баргутӕ",
+    "tr": "Ağırlık ölçer",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00306",
+    "dig": "бардзурд бардзурд барӕн бардзурд нисан",
+    "tr": "Anlaşma - kararname - sözleşme",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00307",
+    "dig": "бастонг ун",
+    "tr": "Acıkmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00308",
+    "dig": "батагъд кӕнун",
+    "tr": "Acele etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00309",
+    "dig": "бафӕлдахун",
+    "tr": "Alt üst etmek ,devirmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00310",
+    "dig": "бафӕлдӕхун",
+    "tr": "Alt üst olmak, devrilmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00311",
+    "dig": "бафӕлевун",
+    "tr": "Aldatmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00312",
+    "dig": "бафеппайд",
+    "tr": "Açıklama - algılama",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00313",
+    "dig": "бафеппайуйнаг (мн. бафеппайуйнӕгтӕ)",
+    "tr": "Anlaşılacak - algılanacak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00314",
+    "dig": "бафеппайун",
+    "tr": "Algılamak - gözlemlemek, fark etmek, analiz etmek - hissetmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00315",
+    "dig": "бахатир кӕнун",
+    "tr": "Affetmek - merhamet",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00316",
+    "dig": "бахӕлӕф кӕнун",
+    "tr": "Acele etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00317",
+    "dig": "бахсӕвӕр кӕнун",
+    "tr": "Akşam yemeği",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00318",
+    "dig": "бахсӕвӕ ун",
+    "tr": "Akşam olması - havanın kararması",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00319",
+    "dig": "бахъеу-хъеу кӕнун",
+    "tr": "Ağlaşmak - sızlanmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00320",
+    "dig": "бӕгъӕнтауйнаг",
+    "tr": "Açık tohumlular",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00321",
+    "dig": "бӕгъӕца",
+    "tr": "Ağır 1) - konuşmak 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00322",
+    "dig": "бӕласӕ (мн. бӕлӕстӕ)",
+    "tr": "Ağaç-lar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00323",
+    "dig": "бӕласгун",
+    "tr": "Ağaçlık alan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00324",
+    "dig": "бӕргӕ",
+    "tr": "Ah keşke",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00325",
+    "dig": "бӕрнадӕ",
+    "tr": "Ajans, kurum 1) - bakım.2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00326",
+    "dig": "бегъели",
+    "tr": "Ahır, ambar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00327",
+    "dig": "бекъӕ",
+    "tr": "Açı 1) - çıkıntı 2) - uc- köşe - kenar 3)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00328",
+    "dig": "бецъогӕндтӕ",
+    "tr": "Antenler",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00329",
+    "dig": "бийнонгин",
+    "tr": "Aile - evli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00330",
+    "dig": "бийнонтӕ",
+    "tr": "Aile - aile fertlerinden her biri",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00331",
+    "dig": "билон",
+    "tr": "Ağız",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00332",
+    "dig": "богъурдахъ, богъур",
+    "tr": "Adem elması (gırtlak)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00333",
+    "dig": "бодӕрагъӕн, бодӕрагъӕн содзунцӕ, уотемӕй бӕлӕсти буни сатӕги бонасадӕн кӕнунцӕ",
+    "tr": "Ağaçların gölgesinde tütsü, buhur dumanlar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00334",
+    "dig": "болкъон",
+    "tr": "Albay - yarbay - (rütbe)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00335",
+    "dig": "буларӕ бӕхтӕ цъӕх кӕрдӕгбӕл сӕ фур зудӕй буларӕ уагътонцӕ",
+    "tr": "Açgözlülük",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00336",
+    "dig": "бунбайзайӕг бунизад",
+    "tr": "Altta kalan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00337",
+    "dig": "бунгъӕдӕ",
+    "tr": "Ahşap tabanlı tezgah 1) - ahşap tabanlı araçlar 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00338",
+    "dig": "бунизад, бунбайзайӕг I",
+    "tr": "Altta kalanlar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00339",
+    "dig": "бунтидзӕуӕг",
+    "tr": "Alttan giden (metro v.s) 1) - yere bakan, sinsi 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00340",
+    "dig": "буцӕу I буцӕу кӕнун",
+    "tr": "Anlaşmazlık, ihtilaf, kavga",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00341",
+    "dig": "гала-гӕла",
+    "tr": "Aptal",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00342",
+    "dig": "гарнец",
+    "tr": "1 litrelik (garntse) hacmi ölçüsü",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00343",
+    "dig": "гӕвзӕй",
+    "tr": "Acınası zavallı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00344",
+    "dig": "гӕдидзӕмбу",
+    "tr": "Anemone",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00345",
+    "dig": "гӕлан-тулан кӕнун",
+    "tr": "Ani bir karar - aniden ilan etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00346",
+    "dig": "гӕлӕхха гӕлӕхха, ӕрбадавӕ мин дон",
+    "tr": "Allah aşkına - lütfen - neolur !",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00347",
+    "dig": "гӕмӕрзӕ гӕмӕрзӕ кӕнун",
+    "tr": "Anlamak, anlama, düşünmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00348",
+    "dig": "гӕндзӕхтӕ",
+    "tr": "Acıiçinde çırpınmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00349",
+    "dig": "гӕркъӕрагӕ (мн. гӕркъӕрӕгтӕ)",
+    "tr": "Alaca karga",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00350",
+    "dig": "гӕрцигон",
+    "tr": "Alabalık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00351",
+    "dig": "гермайнаг",
+    "tr": "Alman - almanyalı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00352",
+    "dig": "геттӕра, геттӕра кӕнун",
+    "tr": "Amaçsızca dolaşan - yürüme",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00353",
+    "dig": "гириззаг",
+    "tr": "Alay konusu olan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00354",
+    "dig": "гом амбар;",
+    "tr": "Ambar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00355",
+    "dig": "гондонӕ",
+    "tr": "Ahır",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00356",
+    "dig": "горда I",
+    "tr": "Antika kılıç.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00357",
+    "dig": "гудургом",
+    "tr": "Ağız",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00358",
+    "dig": "гулувзаг, гулӕвзаг",
+    "tr": "Anlaşılmaz tarzda konuşan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00359",
+    "dig": "гумултуз",
+    "tr": "Aptal",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00360",
+    "dig": "гундзикъах",
+    "tr": "Ağır ayak ,hantal",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00361",
+    "dig": "гъарӕнгӕгӕнӕг (мн. гъарӕнгӕгӕнгутӕ)",
+    "tr": "Ağıt yakan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00362",
+    "dig": "гъарӕнгӕ, гъалӕнгӕ гъарӕнгӕ кӕнун",
+    "tr": "Ağıt",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00363",
+    "dig": "гъӕдӕласӕн",
+    "tr": "Ağaç taşımak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00364",
+    "dig": "гъӕдӕрмӕг арӕзтадон гъӕдӕрмӕг",
+    "tr": "Ahşap - odun, kereste",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00365",
+    "dig": "гъӕдӕсадзӕн",
+    "tr": "Ağaçlandırma - ağaç dikme.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00366",
+    "dig": "гъӕдгарз",
+    "tr": "Ahşap nesneler.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00367",
+    "dig": "гъӕддзӕгъдӕн",
+    "tr": "Alan kesimi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00368",
+    "dig": "гъӕдикуст",
+    "tr": "Ağaç işleri",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00369",
+    "dig": "гъӕдикустгӕнӕг (мн. гъӕдикустгӕнгутӕ)",
+    "tr": "Ağaç işleri yapan marangoz",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00370",
+    "dig": "гъӕдикустгӕнӕн",
+    "tr": "Ağaç işleri yapımak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00371",
+    "dig": "гъӕдингарз (мн. гъӕдингӕрзтӕ)",
+    "tr": "Ahşap şey, ürün.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00372",
+    "dig": "гъӕдиндзаумау (мн. гъӕдиндзаумӕуттӕ)",
+    "tr": "Ahşaptan yapılmış.şeyler",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00373",
+    "dig": "гъӕдиндзаумӕуттӕгӕнӕг (мн. гъӕдиндзаумӕуттӕгӕнгутӕ)",
+    "tr": "Ahşap, doğrama işleri yapan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00374",
+    "dig": "гъӕдинфарс, гъӕдинкъолӕ",
+    "tr": "Ahşap duvar 1) - çerçeve 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00375",
+    "dig": "гъӕдин,гъӕдин хӕдзарӕ",
+    "tr": "Ahşap, ahşap ev.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00376",
+    "dig": "гъӕдисистӕ",
+    "tr": "Ağaç biti",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00377",
+    "dig": "гъӕдкъуӕр",
+    "tr": "Ağaç kakan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00378",
+    "dig": "гъӕдласӕ",
+    "tr": "Ağaç taşıma",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00379",
+    "dig": "гъӕдласӕг",
+    "tr": "Ağaç taşıyan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00380",
+    "dig": "гъӕдласӕн",
+    "tr": "Ağaç taşıma aracı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00381",
+    "dig": "гъӕдцагъд",
+    "tr": "Ağaçların kesilmesi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00382",
+    "dig": "гъӕдцӕгъдӕг",
+    "tr": "Ağaç kesen - oduncu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00383",
+    "dig": "гъӕлагӕса",
+    "tr": "Aptalca , sersemce,bakış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00384",
+    "dig": "гъӕлагӕсӕ гъӕлагӕсӕ кӕнун",
+    "tr": "Aptalca , sersemce,bakış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00385",
+    "dig": "гъӕлӕсидзаг",
+    "tr": "Ağız dolusu - yüksek sesle",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00386",
+    "dig": "гъӕлӕс гъӕлӕс кӕнун",
+    "tr": "Ağız",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00387",
+    "dig": "гъӕнгӕлӕс",
+    "tr": "Ağzı açık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00388",
+    "dig": "гъӕндзуг",
+    "tr": "Açık yara",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00389",
+    "dig": "гъолонгонд",
+    "tr": "Alacalı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00390",
+    "dig": "гъолондзийнадӕ (мн. гъолондзийнӕдтӕ)",
+    "tr": "Alacalı davranmak ,haksızlık, adaletsizlik, ikiyüzlülük",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00391",
+    "dig": "гъолонцъеу",
+    "tr": "Alaca kuş",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00392",
+    "dig": "гъолон гӕлӕу",
+    "tr": "Alaca sincap",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00393",
+    "dig": "гъолон кӕсалгӕ",
+    "tr": "Alabalık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00394",
+    "dig": "гъомпал кӕнун",
+    "tr": "Alışmak , dadanmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00395",
+    "dig": "гъомпал ун",
+    "tr": "Alıkşkın olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00396",
+    "dig": "гъо II [hо] - гъо, хӕдӕгай",
+    "tr": "Ah evet sahiden !",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00397",
+    "dig": "дали-дали",
+    "tr": "Alkışlayan eller - uğurlamak - güle, gülle",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00398",
+    "dig": "дамугъуат",
+    "tr": "Alfabe",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00399",
+    "dig": "дарӕгой",
+    "tr": "Anne",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00400",
+    "dig": "дӕгъӕл",
+    "tr": "Anahtar.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00401",
+    "dig": "дӕлазгъунст ,,; мӕ седзӕртӕн арви дӕлазгъунстӕй кӕндзӕнӕн хуӕрдамал уоди рагъӕй",
+    "tr": "Altında - çatısı altında, gökyüzü altında",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00402",
+    "dig": "дӕлӕуӕз",
+    "tr": "Alttarafa yerleştirmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00403",
+    "dig": "дӕлбал",
+    "tr": "Alttakım.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00404",
+    "dig": "дӕлбункаст",
+    "tr": "Alttan bakma, şüphe ile bakmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00405",
+    "dig": "дӕлвӕндаг",
+    "tr": "Alt yol, yol altı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00406",
+    "dig": "дӕллӕй",
+    "tr": "Alt tarafta",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00407",
+    "dig": "дӕллӕйти мӕ дӕллӕйти уайӕ",
+    "tr": "Alt taraflarda ,aşağlarda",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00408",
+    "dig": "дӕлсифӕ",
+    "tr": "Alt yapraklar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00409",
+    "dig": "дӕлхайадӕ",
+    "tr": "Alt bölüm",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00410",
+    "dig": "дзагуртадзийнӕ",
+    "tr": "Ağaç işleme araçları - (keski - keser)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00411",
+    "dig": "дзагъуӕ",
+    "tr": "Alçı, el çıkığı sıcak pansuman",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00412",
+    "dig": "дзалгъӕдӕ",
+    "tr": "Açelya",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00413",
+    "dig": "дзангъӕр",
+    "tr": "Alışılmadık, yeşil veya mavi gözlü hayvan.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00414",
+    "dig": "дзӕгъардаст",
+    "tr": "Adam başının alacalı tıraşı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00415",
+    "dig": "дзӕгъар, дзогъар, дзохар, дзӕгъал-мугъул кӕнун",
+    "tr": "Alacalı - çok renkli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00416",
+    "dig": "дзӕгъӕлзунд ; дзӕгъӕлзунд миутӕ кӕнун ; дзӕгъӕлзунд ун ; дзӕгъӕлзунд кӕнун",
+    "tr": "Abartılı; çılgınca davranan - deli olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00417",
+    "dig": "дзӕгъӕлмард",
+    "tr": "Aptalca boşa ölüm",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00418",
+    "dig": "дзӕгъӕлхадт дзӕгъӕлхадт кӕнун",
+    "tr": "Amaçsızca dolaşmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00419",
+    "dig": "дзӕгъӕлхӕтӕг",
+    "tr": "Amaçsızca dolaşan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00420",
+    "dig": "дзинау-минау",
+    "tr": "Ancak - zar zor",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00421",
+    "dig": "дзинӕзт",
+    "tr": "Ağlama - inilti",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00422",
+    "dig": "дзогъар см. дзӕгъар.",
+    "tr": "Alnı beyaz hayvan - (alacalı)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00423",
+    "dig": "дзурддаг (мн. дзурддӕгтӕ)",
+    "tr": "Anlaşmazlık - uyuşmazlık - tartışmalı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00424",
+    "dig": "дзурдихат",
+    "tr": "Aksan, telaffuz ve diksiyon",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00425",
+    "dig": "дзухӕй",
+    "tr": "Ağızla",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00426",
+    "dig": "дзухълӕуд",
+    "tr": "Ani durmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00427",
+    "dig": "дзухъмард",
+    "tr": "Ani ölüm",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00428",
+    "dig": "дзухъхъистад",
+    "tr": "Aniden kalkmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00429",
+    "dig": "догӕнттӕ",
+    "tr": "Ağız köşelerinde.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00430",
+    "dig": "додоййаг : ду фуддӕрагӕн зӕгъис: «Нӕ бӕззетӕ», фал додоййаг мин дӕ сӕр",
+    "tr": "Acınacak halde olan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00431",
+    "dig": "доли",
+    "tr": "44.4 miligram şiddetinin ölçülmesi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00432",
+    "dig": "дорфӕткъу",
+    "tr": "Alıç",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00433",
+    "dig": "дунгӕбарӕн",
+    "tr": "Anemometre .(ruzgar ölçer)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00434",
+    "dig": "елун уелун",
+    "tr": "Ağızda birşeyi çiğnemek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00435",
+    "dig": "еппӕрд",
+    "tr": "Akıllı, zeki, soyut",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00436",
+    "dig": "есӕг (мн. есгутӕ)",
+    "tr": "Alıcı - alıcılar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00437",
+    "dig": "есӕн",
+    "tr": "Alınan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00438",
+    "dig": "есуйнаг",
+    "tr": "Alacak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00439",
+    "dig": "есун",
+    "tr": "Almak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00440",
+    "dig": "есунвӕндӕ",
+    "tr": "Almaya niyetlenmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00441",
+    "dig": "ехх",
+    "tr": "Ahh !",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00442",
+    "dig": "загъдтаг, зӕгъдтаг",
+    "tr": "Anlaşmazlık - kavga",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00443",
+    "dig": "зӕбӕтдзӕгъдӕ зӕбӕтдзӕгъдӕ кӕнун",
+    "tr": "Acı, ıstırap içinde kavga, tekme.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00444",
+    "dig": "зӕгъдтаг",
+    "tr": "Anlaşmazlık konusu - tartışmalı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00445",
+    "dig": "зӕлдӕттӕг",
+    "tr": "Akustik yayıcı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00446",
+    "dig": "зӕлхизт",
+    "tr": "Akustik - geçirgenlik",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00447",
+    "dig": "зӕнхи уӕзт",
+    "tr": "Ağırlığı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00448",
+    "dig": "зӕнхонуг I",
+    "tr": "Ağız kavgası.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00449",
+    "dig": "зӕрдӕргом",
+    "tr": "Açık yüreklilik",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00450",
+    "dig": "зӕрдӕргомӕй",
+    "tr": "Açık yüreklilikle",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00451",
+    "dig": "зӕрдерух ӕфсӕддон ӕма фиййау цӕуиуонцӕ имӕ зӕрдерух",
+    "tr": "Açık kalpli - sıcak - nazik",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00452",
+    "dig": "зӕрдигъалӕй",
+    "tr": "Açık yüreklilikle - neşeli bir ruh hali ile.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00453",
+    "dig": "зӕрдрохсон иссердтон мӕ зард се “хсӕн зӕрдрохсон бунати",
+    "tr": "Açık - aydınlık kalpli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00454",
+    "dig": "зӕрдхъурмӕй",
+    "tr": "Ağlamaklı - kederli - üzgün",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00455",
+    "dig": "зӕрийнӕ",
+    "tr": "Altın",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00456",
+    "dig": "зӕрийнӕдзикко",
+    "tr": "Altın saçlı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00457",
+    "dig": "зӕринбид",
+    "tr": "Altın örgü.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00458",
+    "dig": "зӕринбос",
+    "tr": "Altın kordon - altın kemer - altın zincir",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00459",
+    "dig": "зӕриндаг, зӕлиндаг зӕриндаг гъуддӕгтӕ кӕнун",
+    "tr": "Altın, metalik iplik, altın iplikle nakış,. yapmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00460",
+    "dig": "зӕриндзӕргӕс",
+    "tr": "Altın kartal",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00461",
+    "dig": "зӕринсар",
+    "tr": "Altın başlı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00462",
+    "dig": "зӕринхелӕ",
+    "tr": "Altın saçlı, sarışın",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00463",
+    "dig": "зӕрин зӕрин нивтӕ дин ӕз не скарстон",
+    "tr": "Altın",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00464",
+    "dig": "зӕхълӕуд, дзухълӕуд",
+    "tr": "Aniden durdurmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00465",
+    "dig": "зӕхъмард, дзухъмард. зӕхъмард фӕуун",
+    "tr": "Aniden ölmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00466",
+    "dig": "зинна-нӕзинна",
+    "tr": "Ancak görünen, zor görünen",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00467",
+    "dig": "зинхатӕн",
+    "tr": "Anlaşılmaz.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00468",
+    "dig": "зудӕгӕнӕг (мн. зудӕгӕнгутӕ)",
+    "tr": "Açgözlü olan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00469",
+    "dig": "зудӕдзийнадӕ",
+    "tr": "Açgözlülük",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00470",
+    "dig": "зудӕй",
+    "tr": "Açgözlülükle",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00471",
+    "dig": "зудӕ ,зудӕ кӕнун, зудӕ ун",
+    "tr": "Açgözlü",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00472",
+    "dig": "зудхи",
+    "tr": "Açgözlü, bir cimri.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00473",
+    "dig": "зундагор",
+    "tr": "Akıl arayan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00474",
+    "dig": "зундамонӕг (мн. зундамонгутӕ)",
+    "tr": "Akıl veren",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00475",
+    "dig": "зундахӕст",
+    "tr": "Aklın alacağı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00476",
+    "dig": "зундгин",
+    "tr": "Akıllı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00477",
+    "dig": "зундгъӕуагӕ",
+    "tr": "Aptal - (eksik akıl)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00478",
+    "dig": "зундирахаст",
+    "tr": "Akıl durumu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00479",
+    "dig": "зунд (мн. зундтитӕ)",
+    "tr": "Akıl",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00480",
+    "dig": "зуп-зӕгъгӕ",
+    "tr": "Anında, hemen, çabucak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00481",
+    "dig": "зуркъӕ:бийнаг ходӕ - скъелхадт, зуркъӕ дзабуртӕ - ӕнгон – загнута,",
+    "tr": "Yakın (bitişik) - yüksek taraf 1) -süslü terlik 2",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00482",
+    "dig": "игон .игон дуар,игон кӕнун,игон ун",
+    "tr": "Açık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00483",
+    "dig": "идӕуццаг : идӕуццаг кӕнун",
+    "tr": "Anlaşmazlık konusu - tartışmalı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00484",
+    "dig": "идзулд",
+    "tr": "Açık hava 1) - gülümsemek 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00485",
+    "dig": "изӕйрон:изӕйрон автобус",
+    "tr": "Akşama ait",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00486",
+    "dig": "изӕрӕй",
+    "tr": "Akşamdan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00487",
+    "dig": "изӕрӕрдӕмӕ,",
+    "tr": "Akşama doğru",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00488",
+    "dig": "изӕрӕхсӕвӕ",
+    "tr": "Alacakaranlık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00489",
+    "dig": "изӕрдар: изӕрдартӕ кӕнун",
+    "tr": "Alaca karanlıkta",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00490",
+    "dig": "изӕри",
+    "tr": "Akşama",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00491",
+    "dig": "изӕригон",
+    "tr": "Akşamüzeri",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00492",
+    "dig": "изӕриккон",
+    "tr": "Akşamki",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00493",
+    "dig": "изӕрмӕ",
+    "tr": "Akşama kadar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00494",
+    "dig": "изӕрмелтӕ",
+    "tr": "Alacakaranlık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00495",
+    "dig": "изӕрсарӕй",
+    "tr": "Akşamdan beri",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00496",
+    "dig": "изӕр: изӕр кӕнун",
+    "tr": "Akşam - akşam etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00497",
+    "dig": "имӕхст",
+    "tr": "Ani su hareketi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00498",
+    "dig": "инӕлар-болкъон",
+    "tr": "Albay",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00499",
+    "dig": "ирдӕнгӕс:ракӕсай, ӕй дуйне ирдӕнгӕс",
+    "tr": "Açık - aydınlık hava",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00500",
+    "dig": "ирдбауӕр",
+    "tr": "Açık tenli.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00501",
+    "dig": "ирдцъарӕ",
+    "tr": "Açık tenli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00502",
+    "dig": "ирдцъӕх",
+    "tr": "Açık mavi.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00503",
+    "dig": "исахур ун",
+    "tr": "Alışmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00504",
+    "dig": "исӕлвӕсӕг",
+    "tr": "Aniden ortaya çıkıp gelen",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00505",
+    "dig": "исӕлвӕсун",
+    "tr": "Aniden ortaya çıkmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00506",
+    "dig": "исӕргом , исӕргон ун",
+    "tr": "Açığa çıkmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00507",
+    "dig": "исӕстонг ун",
+    "tr": "Acıkmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00508",
+    "dig": "исбунӕй кӕнун",
+    "tr": "Altetme,yıkmak ve devirmek.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00509",
+    "dig": "исгалеутӕ кӕнун",
+    "tr": "Aksileşmek - inatlaşmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00510",
+    "dig": "исдзиназун",
+    "tr": "Ağlamak, çığlık atmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00511",
+    "dig": "исигон ун",
+    "tr": "Açılmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00512",
+    "dig": "исист",
+    "tr": "Alınmış 1) - kaldırılmış 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00513",
+    "dig": "искӕун",
+    "tr": "Ağlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00514",
+    "dig": "искӕунгъӕлӕстӕ ун",
+    "tr": "Ağlamaklı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00515",
+    "dig": "иской ,иской кӕнун",
+    "tr": "Anmak, bahsetmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00516",
+    "dig": "ислӕг кӕнун",
+    "tr": "Adam etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00517",
+    "dig": "ислӕг ун",
+    "tr": "Adam olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00518",
+    "dig": "исресун",
+    "tr": "Ağrımak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00519",
+    "dig": "исфӕрсаг кӕнун",
+    "tr": "Ağıt yakmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00520",
+    "dig": "исхъурмӕ кӕнун",
+    "tr": "Ağlamaklı yapmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00521",
+    "dig": "исхъурмӕ ун",
+    "tr": "Ağlamaklı olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00522",
+    "dig": "итигъдадӕ",
+    "tr": "Alan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00523",
+    "dig": "итигъдӕг",
+    "tr": "Açık alan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00524",
+    "dig": "иуӕндӕг",
+    "tr": "Akıllı zeki neşeli.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00525",
+    "dig": "ихӕсесӕг (мн. ихӕсесгутӕ)",
+    "tr": "Alacaklı - borç alan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00526",
+    "dig": "ихӕсист",
+    "tr": "Alınmış borç - taahüt.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00527",
+    "dig": "кадӕнгӕгӕнӕг (мн. кадӕнгӕгӕнгутӕ)",
+    "tr": "Ağıt yakan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00528",
+    "dig": "кӕвдӕс",
+    "tr": "Ahırda hayvan yemliği",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00529",
+    "dig": "кӕлӕф гъӕлӕс",
+    "tr": "Ağzı açık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00530",
+    "dig": "кӕлгӕ . кӕлгӕ цадӕ",
+    "tr": "Akış - göl",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00531",
+    "dig": "кӕлгӕ-уӕлгӕ",
+    "tr": "Ağzına kadar dolu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00532",
+    "dig": "кӕндуц",
+    "tr": "Ağaç",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00533",
+    "dig": "кӕнон .кӕнон кӕнун,; хӕрӕгӕн ӕ рагъбӕл устур кӕнон ӕма сункъӕ адтӕй",
+    "tr": "Alışkanlık 1) - apse 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00534",
+    "dig": "кӕрӕф",
+    "tr": "Açgözlü paragöz, bencil, tamahkâr.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00535",
+    "dig": "кӕрӕфдзийнадӕ",
+    "tr": "Açgözlülük, hırs",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00536",
+    "dig": "кӕуӕггаг (мн. кӕуӕггӕгтӕ) кӕуӕггаг ун",
+    "tr": "Acınacak zavallı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00537",
+    "dig": "кӕуӕг (мн. кӕугутӕ)",
+    "tr": "Ağlayan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00538",
+    "dig": "кӕуйнаг (мн. кӕуйнӕгтӕ)",
+    "tr": "Ağlanılacak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00539",
+    "dig": "кӕунгъӕлӕс",
+    "tr": "Ağlamaklı ses.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00540",
+    "dig": "кӕунгъӕлӕсӕй",
+    "tr": "Ağlamaklı sesle.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00541",
+    "dig": "кӕундзӕг",
+    "tr": "Ağlamaklı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00542",
+    "dig": "кӕун - кӕун кӕнун",
+    "tr": "Ağlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00543",
+    "dig": "кетаргун",
+    "tr": "Ahlaki",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00544",
+    "dig": "кетар.ӕнӕ кетар куст",
+    "tr": "Anlam - (anlamsız bir iş)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00545",
+    "dig": "кируӕ ,кируӕ ласун",
+    "tr": "Ağıryük aşımacılığı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00546",
+    "dig": "киудт :зундӕй киудт",
+    "tr": "Akıldan yana sorunlu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00547",
+    "dig": "комвӕдес",
+    "tr": "Ajitasyon, anksiyete, imdat.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00548",
+    "dig": "комдзӕфӕй",
+    "tr": "Aç gözlü",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00549",
+    "dig": "кудт",
+    "tr": "Ağlama",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00550",
+    "dig": "курисӕр",
+    "tr": "Aptal - salak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00551",
+    "dig": "къададон",
+    "tr": "Akarsu.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00552",
+    "dig": "къамарца уст.",
+    "tr": "Ahşap bir zincir.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00553",
+    "dig": "къӕдздун",
+    "tr": "Akrep.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00554",
+    "dig": "къӕлӕтбос (мн. къӕлӕтбӕстӕ) къӕлӕтбӕстӕ хуӕрун,; ӕз уордӕмӕ ку хуардтон рагӕй къӕлӕтбӕстӕ",
+    "tr": "Ahşap kasnak yayın ipi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00555",
+    "dig": "къӕлӕтгонд",
+    "tr": "Ahşap halka yayı gibi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00556",
+    "dig": "къӕрцц-къӕрцц",
+    "tr": "Alkışlayan eller",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00557",
+    "dig": "къӕсмустӕ .фал къӕсмустӕй лӕг иливдӕй кӕд хӕтуй?",
+    "tr": "Aksesuarlar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00558",
+    "dig": "къембур",
+    "tr": "Ağız, burun, çene",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00559",
+    "dig": "къирттунцъеу",
+    "tr": "Altın renkli guguk",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00560",
+    "dig": "къоти",
+    "tr": "Apse - iltihap - irin",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00561",
+    "dig": "къото - I",
+    "tr": "Ahır 1) - tahıl deposu 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00562",
+    "dig": "къуӕлхун",
+    "tr": "Aksayarak yürümek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00563",
+    "dig": "къумбарӕн",
+    "tr": "Açıölçer iletki.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00564",
+    "dig": "къуппа",
+    "tr": "Açılmamış çiçek.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00565",
+    "dig": "лӕгӕвзурстӕй",
+    "tr": "Adam seçerek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00566",
+    "dig": "лӕгӕй-лӕгмӕ",
+    "tr": "Adamdan adama.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00567",
+    "dig": "лӕггаг",
+    "tr": "Adamlık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00568",
+    "dig": "лӕггорӕг",
+    "tr": "Adam arayan.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00569",
+    "dig": "лӕгдонӕ",
+    "tr": "Ahır da çobanlar için ayrılan bölüm.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00570",
+    "dig": "лӕгъзой",
+    "tr": "Akar su",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00571",
+    "dig": "лӕг, лӕг кӕнун; лӕг ун",
+    "tr": "Adam,kişi,koca,büyümek adam olmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00572",
+    "dig": "лӕдӕрӕн",
+    "tr": "Anlama kavrama.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00573",
+    "dig": "лӕдӕргӕ . лӕдӕргӕ сувӕллон",
+    "tr": "Anlamak,akıllı,uslu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00574",
+    "dig": "лӕдӕрд . лӕдӕрд ун , лӕдӕрд ӕй",
+    "tr": "Anlayış - anlayışlı olmak -",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00575",
+    "dig": "лӕдӕрунгӕнӕг (мн. лӕдӕрунгӕнгутӕ)",
+    "tr": "Açıklayıcı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00576",
+    "dig": "лӕдӕрунгӕнӕн",
+    "tr": "Açıklanan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00577",
+    "dig": "лӕдӕрунгонд",
+    "tr": "Açıklanmış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00578",
+    "dig": "лӕдӕрун, лӕдӕрун кӕнун",
+    "tr": "Anlamak - anlatmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00579",
+    "dig": "лӕсуф",
+    "tr": "Adaçayı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00580",
+    "dig": "лискъӕфдзауӕн . лискъӕфдзауӕн кӕнун",
+    "tr": "Ahududu toplamak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00581",
+    "dig": "лот",
+    "tr": "Ağırlık ölçüsü = 12,8 gram.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00582",
+    "dig": "мадӕгин",
+    "tr": "Anneli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00583",
+    "dig": "мадӕл ; II мадӕл фус ; мадӕл фустӕ дугӕйттӕ ку фӕззайунцӕ",
+    "tr": "Anaç - anaç koyunlar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00584",
+    "dig": "мадӕл I",
+    "tr": "Anaç",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00585",
+    "dig": "мадӕ (мн. мадтӕлтӕ) мадӕ кӕнун",
+    "tr": "Anne - (anneler)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00586",
+    "dig": "мадеуӕг",
+    "tr": "Annelik.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00587",
+    "dig": "мадизӕнӕг",
+    "tr": "Annenin çoçukları",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00588",
+    "dig": "мадифӕсхъӕ",
+    "tr": "Annesinin kopyası - (çocuk için denir)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00589",
+    "dig": "мадихай",
+    "tr": "Anne hakkı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00590",
+    "dig": "мадтӕлдзийнадӕ",
+    "tr": "Annelik.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00591",
+    "dig": "мадтӕлон",
+    "tr": "Ana kaynaklı - (ana dil - ana vatan)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00592",
+    "dig": "майрӕн: майрӕни мӕйӕ",
+    "tr": "Ağıstos ayı - (isevi - dinsel takvim)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00593",
+    "dig": "мастдзийнадӕ",
+    "tr": "Acı ve kızgınlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00594",
+    "dig": "ма III ма дин ци зӕгъон",
+    "tr": "A'ma - a'ma sana ne desem",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00595",
+    "dig": "мӕгурӕг, мӕгуйраг",
+    "tr": "Acınacak derecede yoksul",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00596",
+    "dig": "мӕнгардеуӕг",
+    "tr": "Aldatma",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00597",
+    "dig": "мӕскъӕ I",
+    "tr": "Ağaçlar ve çalılar ile kaplanmış derin dağ geçidi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00598",
+    "dig": "мӕстадӕ - мӕстадӕ кӕнун",
+    "tr": "Acı bir tadı olan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00599",
+    "dig": "мӕстӕ",
+    "tr": "Acı - tuzlu kaynakları",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00600",
+    "dig": "мӕстӕфсес",
+    "tr": "Acıya doymuş - kederli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00601",
+    "dig": "мӕстдон",
+    "tr": "Acısu - maden suyu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00602",
+    "dig": "мӕстмарӕн",
+    "tr": "Alay 1) - üzgün , kırgın 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00603",
+    "dig": "мӕстхалуг",
+    "tr": "Acı - buruk",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00604",
+    "dig": "мӕст-",
+    "tr": "Acı, tuzlu bir maden suyu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00605",
+    "dig": "мела I",
+    "tr": "Anlaşılmamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00606",
+    "dig": "меркъӕ ; дугъосуги кӕд инсӕй меркъи гъудӕй, уӕд си Сирдон ба еунӕг зади меркъӕ никкӕнидӕ",
+    "tr": "Ağırlık ölçüsü = 24 kg.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00607",
+    "dig": "миййаг .кӕд, миййаг, нӕ фегъуста,нӕ дин дзурдтон миййаг?,",
+    "tr": "Acaba, Belki.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00608",
+    "dig": "мисатир",
+    "tr": "Amonyak - nişadır",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00609",
+    "dig": "мисхъал",
+    "tr": "Ağırlık ölçüsü = 4,27 gram",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00610",
+    "dig": "мудгӕрдӕг",
+    "tr": "Adaçayı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00611",
+    "dig": "мукъур",
+    "tr": "Ağzı sıkı - pişkin kişi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00612",
+    "dig": "мустук",
+    "tr": "Ağızlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00613",
+    "dig": "найфон",
+    "tr": "Akraba topluluğu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00614",
+    "dig": "найфуат",
+    "tr": "Akrabaların yıllık anı için toplandıkları yer",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00615",
+    "dig": "нӕлӕдӕрӕг (мн. нӕлӕдӕргутӕ)",
+    "tr": "Anlamayan.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00616",
+    "dig": "нӕлӕдӕрундзийнадӕ",
+    "tr": "Anlamamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00617",
+    "dig": "немуц",
+    "tr": "Alman",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00618",
+    "dig": "немуцаг",
+    "tr": "Almanyalı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00619",
+    "dig": "немуцагау",
+    "tr": "Alman gibi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00620",
+    "dig": "ниббӕгъет кӕнун",
+    "tr": "Afallayıp şaşkın bakmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00621",
+    "dig": "ниббӕгъет ун",
+    "tr": "Affalamak - şaşmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00622",
+    "dig": "ниббунӕй кӕнун",
+    "tr": "Alt etmek.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00623",
+    "dig": "ниббунӕй ун",
+    "tr": "Alta kalmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00624",
+    "dig": "нивагъӕ :сирдтӕ зингӕй сӕ нивагъӕ уидтонцӕ, идардмӕ си лигъдӕнцӕ",
+    "tr": "Akibet,son ,talihsizlik.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00625",
+    "dig": "нивондаг",
+    "tr": "Adak,kurbanlık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00626",
+    "dig": "ниггалан-тулан кӕнун :Хуцау ниггӕлан-тулан кодта, ӕма гъуддаг, ӕцӕгӕйдӕр, уотӕ рауадӕй",
+    "tr": "Ani bir kararı duyurmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00627",
+    "dig": "ниггӕмӕрзӕ кӕнун",
+    "tr": "Anlamak - kavramak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00628",
+    "dig": "ниггумс кӕнун (ласун)",
+    "tr": "Ağır bir darbe indirmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00629",
+    "dig": "ниггуррец кӕнун (ласун)",
+    "tr": "Acele, acele çıkarmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00630",
+    "dig": "нигъгъӕла ун",
+    "tr": "Aptallaşmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00631",
+    "dig": "нидздзӕхст кӕнун (ласун)",
+    "tr": "Ağır bir darbe indirebilmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00632",
+    "dig": "нийгон кӕнун (мн. нийгӕнттӕ кӕнун)",
+    "tr": "Açmak - (çıplaklık)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00633",
+    "dig": "никкӕун",
+    "tr": "Ağlamak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00634",
+    "dig": "ниллӕг: ниллӕг рауӕн низина; ниллӕг тӕрфӕ",
+    "tr": "Alçak, çukur düşük engin.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00635",
+    "dig": "ниндӕ .ниндӕ кӕнун фӕсевӕдӕн дӕр ести ,ниндӕ гъӕуй и",
+    "tr": "Alçak gönüllü - mütevazi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00636",
+    "dig": "нирдзӕф кӕнун",
+    "tr": "Alkışlamak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00637",
+    "dig": "ниссӕххӕт кӕнун",
+    "tr": "Aniden yağan yağmur",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00638",
+    "dig": "нистауӕн",
+    "tr": "Antlaşma - taahhütname 1) - mesaj 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00639",
+    "dig": "ниттӕходуй кӕнун",
+    "tr": "Ahh keşke demek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00640",
+    "dig": "ниуӕзтӕфӕллад",
+    "tr": "Akşamdan kalma.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00641",
+    "dig": "ниуӕзтвӕлладӕй",
+    "tr": "Akşamdan kalarak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00642",
+    "dig": "ниууорамун",
+    "tr": "Alıkoymak - durdurmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00643",
+    "dig": "ниффӕлдесун",
+    "tr": "Adamak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00644",
+    "dig": "нихидзиуаргин",
+    "tr": "Alnı yıldızlı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00645",
+    "dig": "нихмӕ . ; нихмӕ архайд ; нихмӕ дзурд; нихмӕ гъаст ; нихмӕ ӕвӕрун; нихмӕ дзорун ; нихмӕ лӕуун",
+    "tr": "Aleyhinde,karşısında.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00646",
+    "dig": "нихстуат",
+    "tr": "Aksaklığı düzeltme",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00647",
+    "dig": "ниххатир кӕнун",
+    "tr": "Affetmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00648",
+    "dig": "ниххӕфт кӕнун",
+    "tr": "Ağır tokat vurmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00649",
+    "dig": "номхигъдӕй",
+    "tr": "Adıyla",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00650",
+    "dig": "номхундӕй, нонхундӕй",
+    "tr": "Adıyla çağrılarak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00651",
+    "dig": "номхундон",
+    "tr": "Adıyla çağrılmış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00652",
+    "dig": "номхунд, номхундӕ",
+    "tr": "Adıyla çağırmak - davet",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00653",
+    "dig": "нон см. ном.",
+    "tr": "Ad -isim",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00654",
+    "dig": "папилойнӕ .папилойнӕ кӕнун",
+    "tr": "Adet 1) - savurganlık, saçılma, hırsızlık, yağma 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00655",
+    "dig": "пеллон",
+    "tr": "Alev, tava 1) - öfke, yanık, öfkeli olmak 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00656",
+    "dig": "пъалет",
+    "tr": "Apolet",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00657",
+    "dig": "рабунӕй кӕнун",
+    "tr": "Alt etmek - (güreşte yenmek)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00658",
+    "dig": "рагимис . рагимис, реуи бабӕй ци цадӕ ‘й?",
+    "tr": "Anılar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00659",
+    "dig": "райвӕрӕг",
+    "tr": "Alan veren",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00660",
+    "dig": "райвӕрӕ-байвӕрӕ кӕнун",
+    "tr": "Alıp koymak - (doldur boşalt)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00661",
+    "dig": "райгон кӕнун",
+    "tr": "Açmak,ortaya çıkarmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00662",
+    "dig": "райгон ун 1",
+    "tr": "Açılmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00663",
+    "dig": "райзӕрун",
+    "tr": "Akşam oluverdi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00664",
+    "dig": "райзӕр кӕнун, райизӕр кӕнун",
+    "tr": "Akşam yaptı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00665",
+    "dig": "райзӕр ун, райизӕр ун",
+    "tr": "Akşama ertelemek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00666",
+    "dig": "райсӕг (мн. райсгутӕ)",
+    "tr": "Alıcı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00667",
+    "dig": "райсӕ-байсӕ кӕнун",
+    "tr": "Alış veriş.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00668",
+    "dig": "райсун 1; хе райсун",
+    "tr": "Almak,",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00669",
+    "dig": "рамбурд кӕнун",
+    "tr": "Almak toplamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00670",
+    "dig": "раргом кӕнун",
+    "tr": "Açıklamak,yüz yüze gelmek.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00671",
+    "dig": "раргом ун",
+    "tr": "Açığa çıkmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00672",
+    "dig": "раскъаун",
+    "tr": "Anlamak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00673",
+    "dig": "растиуӕрцӕ",
+    "tr": "Adil dağılım,eşit dağıtım.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00674",
+    "dig": "расуггӕнагӕ (мн. расуггӕнагитӕ)",
+    "tr": "Alkolik, çabuk sarhoş olan.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00675",
+    "dig": "ратӕрегъӕд кӕнун",
+    "tr": "Acımak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00676",
+    "dig": "раухери кӕнун",
+    "tr": "Acı çekmek - muzdarip",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00677",
+    "dig": "рафӕлгӕсун",
+    "tr": "Anket yapmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00678",
+    "dig": "рафӕлевӕг",
+    "tr": "Aldatan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00679",
+    "dig": "рафӕлевун",
+    "tr": "Aldanmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00680",
+    "dig": "рахизт",
+    "tr": "Açılış 1) - geçiş 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00681",
+    "dig": "рӕвдзес",
+    "tr": "Alıcı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00682",
+    "dig": "рӕстеуӕг",
+    "tr": "Adalet,doğruluk.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00683",
+    "dig": "рӕстзӕрдӕ",
+    "tr": "Adil dürüst, - destekleyici.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00684",
+    "dig": "рӕстиуаг : ӕрдзордзӕнӕй зустӕй рӕстиуагбӕл",
+    "tr": "Ancak gerçeği konuşmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00685",
+    "dig": "рӕстмӕгъудигӕнӕг",
+    "tr": "Aklı başında - doğru düşünen",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00686",
+    "dig": "рӕугутӕ.рӕугути туппуртӕ, рӕугути цъарӕ, рӕугути нез",
+    "tr": "Akciğerler.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00687",
+    "dig": "рӕулӕгӕрст",
+    "tr": "Akış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00688",
+    "dig": "рӕхсбетун .цард рӕхсбетуй",
+    "tr": "Acele - hızlı geçmek - gitmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00689",
+    "dig": "рес",
+    "tr": "аğrısı, kalp ağrısı, deneyim.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00690",
+    "dig": "ресун",
+    "tr": "acı, ağrı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00691",
+    "dig": "рист",
+    "tr": "Ağrı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00692",
+    "dig": "ронг",
+    "tr": "Alkollü içecek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00693",
+    "dig": "ронгацау",
+    "tr": "Alkolik, - ayyaş",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00694",
+    "dig": "сайгӕ-сайгӕ",
+    "tr": "Aldatarak ikna, -k andıra kandıra.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00695",
+    "dig": "сайд",
+    "tr": "Aldatılmak 1) - çılgın adam 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00696",
+    "dig": "сайуйнаг (мн. сайуйнӕгтӕ)",
+    "tr": "Aldatılacak kişi - şapşal - aptal",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00697",
+    "dig": "сайун",
+    "tr": "Aldatmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00698",
+    "dig": "самакъа",
+    "tr": "Ahşap bir zincir",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00699",
+    "dig": "сатӕнварс",
+    "tr": "Açısal tarafı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00700",
+    "dig": "саугуст",
+    "tr": "Ağır iş - (fiziksel çalışma)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00701",
+    "dig": "саулӕг",
+    "tr": "Alt sınıf insanlar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00702",
+    "dig": "саусаун",
+    "tr": "(At rengi) siyah.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00703",
+    "dig": "сӕдӕхсай",
+    "tr": "Altıyüz = 600",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00704",
+    "dig": "сӕмӕнласӕн",
+    "tr": "Ahşap vagon.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00705",
+    "dig": "сӕнӕфтой",
+    "tr": "Alkollü - sarhoş.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00706",
+    "dig": "сӕнтбор",
+    "tr": "Açık sarı, parlak sarı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00707",
+    "dig": "сӕрӕмӕсти : ӕма еци сӕрӕмӕсти ниуӕзтӕбӕл уотӕ багъомпал ӕй и",
+    "tr": "Alkol bağımlısı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00708",
+    "dig": "сӕрбуни, сӕрбунти",
+    "tr": "Alt üst.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00709",
+    "dig": "сӕргин",
+    "tr": "Akıllı, mantıklı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00710",
+    "dig": "сӕргъӕнау.сӕргъӕнау давунмӕ нӕ фӕццудтӕн",
+    "tr": "Aptalca.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00711",
+    "dig": "сӕргъӕндзийнадӕ",
+    "tr": "Aptallık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00712",
+    "dig": "сӕхъсун: сӕхъсун кӕнун",
+    "tr": "Aniden susturuldu; keskin susturuldu, kapa çeneni,",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00713",
+    "dig": "сем",
+    "tr": "Adaçayı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00714",
+    "dig": "сенгонд .еу сенгондӕй иннемӕ рӕдуйун - ходуйнаг",
+    "tr": "Acı tecrübe - hata - yapılan yanlış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00715",
+    "dig": "силӕг",
+    "tr": "Amazon.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00716",
+    "dig": "силгӕ",
+    "tr": "Alabalık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00717",
+    "dig": "силосгӕнӕн",
+    "tr": "Ambara koyma - silo",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00718",
+    "dig": "синдзбун",
+    "tr": "Altı dikenlİ.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00719",
+    "dig": "сире",
+    "tr": "Ahşap divan.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00720",
+    "dig": "скъаторӕгӕнӕг (мн. скъаторӕгӕнгутӕ)",
+    "tr": "Alçı - sıva yapan - lar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00721",
+    "dig": "скъаторӕ. скъаторӕ кӕнун",
+    "tr": "Alçı sıva - (sıvamak - alçılamak)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00722",
+    "dig": "скъӕт, ӕскъӕт, искъӕт",
+    "tr": "Ahır damı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00723",
+    "dig": "собахъ, совахъ",
+    "tr": "Antilop.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00724",
+    "dig": "содзӕггаг.содзӕггаг мард",
+    "tr": "Acı, ağır kayıp.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00725",
+    "dig": "сонт (мн. сӕнттӕ)",
+    "tr": "Aptal, deli, çılgın",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00726",
+    "dig": "стонг",
+    "tr": "Aç (Doymamış)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00727",
+    "dig": "стонгӕй",
+    "tr": "Acdır",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00728",
+    "dig": "стонгдзийнадӕ",
+    "tr": "Açlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00729",
+    "dig": "сугъзӕрийнӕагорӕг (мн. сугъзӕрийнӕагоргутӕ)",
+    "tr": "Altun arayan - (lar)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00730",
+    "dig": "сугъзӕрийнӕдонитулд",
+    "tr": "Altun suyuna batırılmış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00731",
+    "dig": "сугъзӕрийнӕхуз",
+    "tr": "Altun rengi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00732",
+    "dig": "сугъзӕрийнӕ (мн. сугъзӕринттӕ)",
+    "tr": "Altun",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00733",
+    "dig": "сухӕ",
+    "tr": "Ağustos ayı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00734",
+    "dig": "тагъддзийнадӕ",
+    "tr": "Acelecilik",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00735",
+    "dig": "тагъд .тагъд кӕнун а",
+    "tr": "Acele - çabuk - acele etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00736",
+    "dig": "талингӕгӕрӕнттӕ",
+    "tr": "Alacakaranlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00737",
+    "dig": "тамасхан",
+    "tr": "Alt boyunduruk kol demiri.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00738",
+    "dig": "таро",
+    "tr": "Alay",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00739",
+    "dig": "тарф",
+    "tr": "Ağır hasta 1) - derin düşünce 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00740",
+    "dig": "тасӕмхӕццӕ:цидӕр маргъ бацагъта ӕрдзи гъоси ӕнахур тасӕмхӕццӕ фӕдес",
+    "tr": "Alarm sireni",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00741",
+    "dig": "таурӕхъон:таурӕхъон гъудиадӕ",
+    "tr": "Anlatı, bildirimsel cümle 1) - destan - efsane 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00742",
+    "dig": "тауруз",
+    "tr": "Anlaşmazlık - tartışma",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00743",
+    "dig": "тӕгӕр I",
+    "tr": "Akçaağaç, çınar.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00744",
+    "dig": "тӕппазӕ (мн. тӕппӕзтӕ)",
+    "tr": "Acı içinde kıvranmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00745",
+    "dig": "тӕппал",
+    "tr": "Apse, ülser, döküntü.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00746",
+    "dig": "тӕрегъӕддаг",
+    "tr": "Acınacak,zavallı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00747",
+    "dig": "тӕрних",
+    "tr": "Alın.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00748",
+    "dig": "тӕходуй(тӕ)тӕходуйтӕ уоми ку фестинӕ тӕходуйтӕ кӕнун",
+    "tr": "Ah keşke demek - arzulamak - istemek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00749",
+    "dig": "тоггӕлӕн",
+    "tr": "Akan kan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00750",
+    "dig": "тогцох",
+    "tr": "Anemi . - kansızlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00751",
+    "dig": "толхани",
+    "tr": "Ahşap çapa.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00752",
+    "dig": "тонауӕй :фидӕй-фуртмӕ тонауӕй ке фӕййистайтӕ, етӕ уоми",
+    "tr": "Adam kaçırma, yağmа.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00753",
+    "dig": "тонх .царди тонхи рацудӕй тонхи цӕун",
+    "tr": "Aktivite, sosyal faaliyetler, halkla ilişkiler",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00754",
+    "dig": "тохъосау :нӕ тохъосаутӕ “ма инӕуттӕ нӕ коммӕ нӕбал кӕсунцӕ",
+    "tr": "Altsınıf insanlar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00755",
+    "dig": "тума",
+    "tr": "Alt sınıflar.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00756",
+    "dig": "тундзун",
+    "tr": "Acele etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00757",
+    "dig": "туруса, турусса, турса",
+    "tr": "Afiş, bayrak, filama",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00758",
+    "dig": "тутсӕр",
+    "tr": "Aptal",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00759",
+    "dig": "тъӕлланг :тъӕлланг кӕнун",
+    "tr": "Ani keskin bağırma ve ağlama (haykırış) sesleri",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00760",
+    "dig": "тъезун, тъинзун",
+    "tr": "Ağlamak - sızlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00761",
+    "dig": "уагӕр:уагӕр циавӕр адӕймаг ӕй е?",
+    "tr": "Acaba! (Acaba Nasıl Bir Adamdır O?)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00762",
+    "dig": "уаддзуггӕнӕг",
+    "tr": "Aptallaştırıcı - sarhoş edici",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00763",
+    "dig": "уадзӕнгӕ:исаразта имӕ дунги уадзӕнгитӕ",
+    "tr": "Akım - rüzgar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00764",
+    "dig": "уазнисан",
+    "tr": "Amaç.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00765",
+    "dig": "уайсор",
+    "tr": "Acil olan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00766",
+    "dig": "уау",
+    "tr": "Ağrı, acı ifadesi !",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00767",
+    "dig": "уӕзадӕ.уӕзади центр",
+    "tr": "Ağırlık, kilo, ağırlık merkezi.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00768",
+    "dig": "уӕзгӕ",
+    "tr": "Ağırlık, önemli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00769",
+    "dig": "уӕзгингомау",
+    "tr": "Ağırca 1) - önemlice 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00770",
+    "dig": "уӕззаугомау",
+    "tr": "Ağırca, , hantal.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00771",
+    "dig": "уӕззау: уӕззау кӕнун а уӕззау ун а",
+    "tr": "Ağır-şişmanlık, (gebe;) hamile",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00772",
+    "dig": "уӕзун",
+    "tr": "Ağır gelmek - ağır basmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00773",
+    "dig": "уӕлхарзгонд",
+    "tr": "Abartılı harcama.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00774",
+    "dig": "уӕтдонуг",
+    "tr": "Ağır hasta yatalak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00775",
+    "dig": "уӕхӕхай, уӕхӕхӕй ; уӕхӕхай кӕнун",
+    "tr": "Ağlamak. - (vahahay - vahahay)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00776",
+    "dig": "уесхъӕдӕ, есхъӕдӕ",
+    "tr": "Akçaağaç.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00777",
+    "dig": "уодуӕлдайдзийнадӕ",
+    "tr": "Adanmışlık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00778",
+    "dig": "уорсӕгойнӕ",
+    "tr": "Albümin",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00779",
+    "dig": "уорсзакъӕ",
+    "tr": "Ak sakal.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00780",
+    "dig": "уорссӕр",
+    "tr": "Ak saçlı,kırbaş.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00781",
+    "dig": "уорстӕрних",
+    "tr": "Ak alın.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00782",
+    "dig": "уотӕхсӕн, уодӕхсӕн :уотӕхсӕн кӕнун",
+    "tr": "Acı, ızdırap çekmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00783",
+    "dig": "уотӕхсун",
+    "tr": "Acıyan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00784",
+    "dig": "уохх (мн. уоххитӕ) уоххитӕ кӕнун",
+    "tr": "Ah,vah etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00785",
+    "dig": "урундухъ",
+    "tr": "Ahşap yatak. - karyola",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00786",
+    "dig": "усмӕ",
+    "tr": "Anlar, periyodik aralıklarla.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00787",
+    "dig": "ухейраг:.ухери кӕнун,ухери фӕккӕнун",
+    "tr": "Acı çeken - ağrılı - sıkıntılı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00788",
+    "dig": "фаддзӕуӕг",
+    "tr": "Adım adım yürüyen",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00789",
+    "dig": "фарст, фарста",
+    "tr": "Anket",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00790",
+    "dig": "фастӕг",
+    "tr": "Adaçayı",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00791",
+    "dig": "фӕббунӕй кӕнун",
+    "tr": "Altına almak - yenmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00792",
+    "dig": "фӕббунӕй ун",
+    "tr": "Altda kalmak - güreşte yenilmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00793",
+    "dig": "фӕгъгъарӕнгӕ кӕнун",
+    "tr": "Ağıt yakmak - ağlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00794",
+    "dig": "фӕддӕттун",
+    "tr": "(tekrar) verir.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00795",
+    "dig": "фӕдзӕхсӕг:фӕдзӕхсӕг ӕздӕх",
+    "tr": "Amir.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00796",
+    "dig": "фӕдфӕдондзийнадӕ",
+    "tr": "Adışıklık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00797",
+    "dig": "фӕййагъуйун",
+    "tr": "Alışmak alışkanlık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00798",
+    "dig": "фӕййамонун",
+    "tr": "Açıklamak, anlatmak, öğretmek.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00799",
+    "dig": "фӕййахурдзийнадӕ",
+    "tr": "Alışabilmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00800",
+    "dig": "фӕййесун",
+    "tr": "Almak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00801",
+    "dig": "фӕййирд ун",
+    "tr": "Açıklık,netlik.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00802",
+    "dig": "фӕккӕун",
+    "tr": "Ağlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00803",
+    "dig": "фӕкъкъӕрт кӕнун",
+    "tr": "Ameliyat etmek, kesmek (yarmak)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00804",
+    "dig": "фӕкъкъӕрт ун",
+    "tr": "Ameliyatta kesilmek - apsenin yarılması v.s",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00805",
+    "dig": "фӕлдагъдӕй",
+    "tr": "Altı üste çevrili.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00806",
+    "dig": "фӕлдагъд I",
+    "tr": "Alabora, ters aktarmak herk.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00807",
+    "dig": "фӕлдемӕндзийнадӕ",
+    "tr": "Aldatma, hile, serap, illüzyon.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00808",
+    "dig": "фӕлевӕн :цӕмӕн гъӕунцӕ еци фӕлевӕн миутӕ?",
+    "tr": "Aldatma, ihanet,hile.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00809",
+    "dig": "фӕлевун",
+    "tr": "Aldatmak - hile",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00810",
+    "dig": "фӕллӕдӕрун",
+    "tr": "Anlamak - algılamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00811",
+    "dig": "фӕммедӕг ун",
+    "tr": "Aniden içeri girivermek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00812",
+    "dig": "фӕндур",
+    "tr": "Akordeon",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00813",
+    "dig": "фӕндурдзагъд",
+    "tr": "Akardion,mızıka müziği.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00814",
+    "dig": "фӕндурдзӕгъдӕг (мн. фӕндурдзӕгъдгутӕ)",
+    "tr": "Akordeon çalan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00815",
+    "dig": "фӕнникъулд",
+    "tr": "An, bir an. (göz açıp kapayıncaya kadar)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00816",
+    "dig": "фӕнниллӕг кӕнун",
+    "tr": "Alçaltmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00817",
+    "dig": "фӕнниллӕг ун",
+    "tr": "Alçalmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00818",
+    "dig": "фӕрдугцъух: фӕрдугцъух топп",
+    "tr": "Ağızdan dolma tabanca",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00819",
+    "dig": "фӕррасайӕ-басайӕ кӕнун",
+    "tr": "Aldatmak - dolandırmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00820",
+    "dig": "фӕрсивзаг",
+    "tr": "Acı konuşan dil",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00821",
+    "dig": "фӕрсмӕзунд",
+    "tr": "Akırı - yanlış anlayış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00822",
+    "dig": "фӕсӕхсӕвӕр",
+    "tr": "Akşam yemeğinden sonra",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00823",
+    "dig": "фӕсголном",
+    "tr": "Ad -isim",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00824",
+    "dig": "фӕссаст",
+    "tr": "Ani değişim",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00825",
+    "dig": "фӕссосӕг кӕнун",
+    "tr": "Alıkoymak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00826",
+    "dig": "фӕсхуайӕ:фӕсхуайӕ дзурд фӕсхуайӕ дзубанди",
+    "tr": "Alaycı, kışkırtıcı, iğneleyici konuşma",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00827",
+    "dig": "фӕткамунд",
+    "tr": "Ahlak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00828",
+    "dig": "фӕттагъд кӕнун",
+    "tr": "Acele etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00829",
+    "dig": "фӕттӕррӕст кӕнун",
+    "tr": "Aniden fırlamak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00830",
+    "dig": "фӕттундзун",
+    "tr": "Acele etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00831",
+    "dig": "фӕффӕдес",
+    "tr": "Alarm - imdat",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00832",
+    "dig": "фӕффӕдес кӕнун",
+    "tr": "Alarm verme.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00833",
+    "dig": "фӕххатир кӕнун",
+    "tr": "Affetmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00834",
+    "dig": "фӕххӕлӕф кӕнун",
+    "tr": "Acele etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00835",
+    "dig": "февайун",
+    "tr": "Ağarmak - rengi solmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00836",
+    "dig": "февзурун",
+    "tr": "Aniden ortaya çıkıvermek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00837",
+    "dig": "фегон",
+    "tr": "Açılmış",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00838",
+    "dig": "федаунгӕнӕг (мн. федаунгӕнгутӕ)",
+    "tr": "Ara bulucu - (lar)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00839",
+    "dig": "федӕн II",
+    "tr": "Aidat - ödenti",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00840",
+    "dig": "фелвӕсун",
+    "tr": "Aniden ortaya çıkma 1) - çıkık 2)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00841",
+    "dig": "фемӕхсун",
+    "tr": "Akan - sızan -",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00842",
+    "dig": "феппайун",
+    "tr": "Algılamak - hatırlamak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00843",
+    "dig": "фесинмӕ, фесунмӕ",
+    "tr": "Aksi - inat.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00844",
+    "dig": "фудӕртӕх",
+    "tr": "Afet yağmur.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00845",
+    "dig": "фудгириз фудгириз кӕнун фӕккодтай ми ду фудгириз",
+    "tr": "Alay etmek - dalga geçmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00846",
+    "dig": "фудзудӕ",
+    "tr": "Açgözlü.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00847",
+    "dig": "фудкой кӕнун ; фудкой хӕдзарӕ ихалӕг ӕй",
+    "tr": "Aleyhinde konuşmak,dedikodu.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00848",
+    "dig": "фудцъух",
+    "tr": "Ağzı bozuk kötü konuşan.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00849",
+    "dig": "фургуст : фургуст кӕнун",
+    "tr": "Ağır iş yapmak.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00850",
+    "dig": "фурзудӕ",
+    "tr": "Açgözlü - haris",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00851",
+    "dig": "хатабала",
+    "tr": "Anlamsız (anlamsız, anlaşılmaz dil).",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00852",
+    "dig": "хатир :хатир кӕнун а)хатир корун",
+    "tr": "Af, özür, hatır.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00853",
+    "dig": "хатун",
+    "tr": "Anlayış - ikna",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00854",
+    "dig": "хатундзийнадӕ",
+    "tr": "Anlayabilmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00855",
+    "dig": "хӕдзайраг",
+    "tr": "Aileden biri.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00856",
+    "dig": "хӕлӕйфаг",
+    "tr": "Acil",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00857",
+    "dig": "хӕлӕфӕй",
+    "tr": "Acilen",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00858",
+    "dig": "хӕлӕфгӕнгӕй",
+    "tr": "Acele ederken",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00859",
+    "dig": "хӕлӕф:хӕлӕф кӕнун а)",
+    "tr": "Acele: acele etmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00860",
+    "dig": "хӕлеугъӕлӕс",
+    "tr": "Ağzı açık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00861",
+    "dig": "хӕлеугъӕлӕсдзийнадӕ",
+    "tr": "Ağzı açıklık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00862",
+    "dig": "хӕрдгӕ",
+    "tr": "Altın iplik",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00863",
+    "dig": "хӕрдгӕхудт",
+    "tr": "Altın nakış - gümüş sırma",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00864",
+    "dig": "хӕстӕгдзийнадӕ",
+    "tr": "Akrabalık,yakınlık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00865",
+    "dig": "хӕстӕгеуӕг : хӕстӕгеуӕг кӕнун",
+    "tr": "Akrabalık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00866",
+    "dig": "хӕстӕгхаст",
+    "tr": "Aile bağları saygı.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00867",
+    "dig": "хӕфдзаст (мн. хӕфдзӕститӕ)",
+    "tr": "Apse.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00868",
+    "dig": "хӕфнотуг",
+    "tr": "Apse.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00869",
+    "dig": "хеуон",
+    "tr": "Aileden.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00870",
+    "dig": "хехъӕппӕресадӕ",
+    "tr": "Amatörlük",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00871",
+    "dig": "хехъӕппӕресон",
+    "tr": "Amatör.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00872",
+    "dig": "хецайуаг :ӕфсийнаг ӕма хецайуаг, уӕй, алай, уӕй алай!",
+    "tr": "Amirlik,sahip.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00873",
+    "dig": "хецонау",
+    "tr": "Akraba gibi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00874",
+    "dig": "хилаг",
+    "tr": "Anlaşmazlık tartışmalı konu",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00875",
+    "dig": "хуӕдӕлдардзийнадӕ",
+    "tr": "Ağalık - beylik",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00876",
+    "dig": "хуӕдӕфсарӕ, хуӕдӕфсармӕ",
+    "tr": "Alçakgönüllülük, utangaçlık, mütevazılık.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00877",
+    "dig": "хуӕдбун",
+    "tr": "Alt - taban",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00878",
+    "dig": "хуӕдзунд",
+    "tr": "Akıllı, zeki.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00879",
+    "dig": "хуӕрагӕ",
+    "tr": "Açgözlü - doymaz",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00880",
+    "dig": "хуӕрззундирахаст",
+    "tr": "Akil - iyiniyetli",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00881",
+    "dig": "хузисӕфт",
+    "tr": "Ağartılmış soluk.",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00882",
+    "dig": "хуцауистӕн",
+    "tr": "Allah için - (yemin)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00883",
+    "dig": "хуцау (мн. хуцӕуттӕ)",
+    "tr": "Allah - Tanrı - (lar)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00884",
+    "dig": "хъеллау I хъеллау кӕнун, хъеллау II",
+    "tr": "Amaçsız dolaşmak",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00885",
+    "dig": "хъеуа",
+    "tr": "Alakarga",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00886",
+    "dig": "хъеу I , хъеу II",
+    "tr": "Ağlamaklı çığlık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00887",
+    "dig": "хъехъур",
+    "tr": "Adem elması",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00888",
+    "dig": "хъицъу",
+    "tr": "Alabalık",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00889",
+    "dig": "хъосдӕндаг",
+    "tr": "Akıl dişi",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00890",
+    "dig": "хъурдохӕн - хъурдохӕн кӕнун",
+    "tr": "Acı-ıztırap çekmek",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00891",
+    "dig": "цапу I",
+    "tr": "Anormal bacaklar",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00892",
+    "dig": "цӕлгубун",
+    "tr": "Açgöz - obur",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00893",
+    "dig": "цъӕмӕнгӕс",
+    "tr": "Acgözlü - gözü doymayan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00894",
+    "dig": "цъосгъӕдзиндзӕ",
+    "tr": "Acı soğan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00895",
+    "dig": "цъухарӕхст см. дзурдарӕхст.",
+    "tr": "Ağzı düzgün laf eden",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00896",
+    "dig": "цъухӕй - цъухӕй дзоргӕ",
+    "tr": "Ağızdan",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00897",
+    "dig": "цъухӕй-цъухмӕ",
+    "tr": "Ağızdan ağıza",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00898",
+    "dig": "цъухгин",
+    "tr": "Ağzı laf eden (hitabet)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00899",
+    "dig": "цъухдон",
+    "tr": "Ağız suyu (içme suyu)",
+    "ru": "",
+    "en": ""
+  },
+  {
+    "id": "dig_00900",
+    "dig": "цъух рот; цъухи уагӕ",
+    "tr": "Ağız ayarı",
+    "ru": "",
+    "en": ""
+  }
+]
